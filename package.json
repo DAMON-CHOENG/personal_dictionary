@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "name": "gh-pages",
+  "version": "1.0.0",
+  "keywords": [],
+  "author": "",
+  "description": "",
+  "dependencies": {
+    "sass": "^1.66.1",
+    "vitepress": "1.0.0-rc.4"
+  }
+}
