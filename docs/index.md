@@ -13,7 +13,7 @@ hero:
   actions:
     - theme: brand
       text: Chrome/Edge 插件下载
-      link: /zip/person-vocabulary.zip
+      link: https://gitee.com/wamich/personal-vocabulary/raw/main/docs/public/zip/person-vocabulary.zip
     # - theme: alt
     #   text: 安装教程
     #   link: /setup-tutorial
