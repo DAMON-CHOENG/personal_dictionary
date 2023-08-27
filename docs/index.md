@@ -5,7 +5,7 @@ pageClass: custom-home-class
 
 hero:
   name: "个人词库"
-  text: "\n背过很多单词，阅读依然没有提升？\n无数低效时间，无数重复脑力劳动？\n痛苦、烦恼、沮丧、然习得性无助？\n现在，\n找喜欢的英文网站，Try Me。"
+  text: "\n背过很多单词，阅读依然没有提升？\n无数低效时间，无数重复脑力劳动？\n痛苦、烦恼、沮丧、然习得性无助？\n现在，\n找喜欢的英文网站，Try Me"
   tagline: "无打断式阅读，渐进式构建个人词库。\n解决阅读中，生词打断节奏，耐心尽耗的问题。\n但是，\n仍然需要你的强烈的、猛烈的英文阅读的 Passion !"
   # \n专注解决生词，不解决语法，不解决长难句。
   image:
@@ -13,13 +13,10 @@ hero:
   actions:
     - theme: brand
       text: Chrome/Edge 插件下载
-      link: https://gitee.com/wamich/personal-vocabulary/raw/main/docs/public/zip/person-vocabulary.zip
-    # - theme: alt
-    #   text: 安装教程
-    #   link: /setup-tutorial
-    # - theme: alt
-    #   text: 使用教程
-    #   link: /use-tutorial
+      link: https://gitee.com/wamich/personal-vocabulary/raw/main/dist/person-vocabulary.zip
+    - theme: alt
+      text: 使用教程
+      link: https://gitee.com/wamich/personal-vocabulary/blob/main/README.md
 
 features:
   - icon:
@@ -41,7 +38,7 @@ features:
   - icon:
       src: /gui-plugin-svgrepo-com.svg
     title: 相似插件
-    details: "沉浸式翻译、reLingo。"
+    details: "Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译..."
   - icon:
       src: /more-circle-svgrepo-com.svg
     title: 更多

@@ -1,4 +1,4 @@
-# 个人词库
+# [个人词库](https://mingchang.wang)
 
 ## 一、介绍
 
@@ -31,7 +31,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 - Chrome 应用商店 （申请中）
 - TODO: Edge、Firefox
-- 本地下载 [zip](./docs/public/zip/person-vocabulary.zip) 包，解压安装（需要打开开发者设置选项）
+- 本地下载 [安装包](./dist/person-vocabulary.zip) ，解压安装（需要打开开发者设置选项）
 
 ## 三、使用说明
 
