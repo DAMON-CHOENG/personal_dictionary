@@ -31,7 +31,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 - Chrome 应用商店 （申请中）
 - TODO: Edge、Firefox
-- 本地下载 [安装包](./dist/person-vocabulary.zip) ，解压安装（需要打开开发者设置选项）
+- 本地下载 [安装包](./extension-releases/person-vocabulary.zip) ，解压安装（需要打开开发者设置选项）
 
 ## 三、使用说明
 
@@ -44,10 +44,10 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 - 空格键: 删除生词，取消高亮
 
 > 高亮样式(红色背景)
-> ![高亮生词-展示释义](docs/public/screenshot/content/高亮生词-展示释义-vue.jpg)
+> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义-vue.jpg)
 
 > 高亮样式(灰色下划线)
-> ![高亮生词-展示释义](docs/public/screenshot/content/高亮生词-展示释义.png)
+> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义.png)
 
 #### 3.1.2 查询新词 + 自动播放发音
 
@@ -55,28 +55,28 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 - 空格键: 加入生词，同时高亮
 
 > 高亮样式(红色背景)
-> ![单词释义](docs/public/screenshot/content/查询单词释义-vue.jpg)
+> ![单词释义](screenshot/content/查询单词释义-vue.jpg)
 
 > 高亮样式(灰色下划线)
-> ![单词释义](docs/public/screenshot/content/查询单词释义.png)
+> ![单词释义](screenshot/content/查询单词释义.png)
 
 #### 3.1.3 短句翻译 + 自动播放语音
 
 - S 键 / 2 次 F 键: 短句翻译
-  ![生词一览](docs/public/screenshot/content/短句翻译.png)
+  ![生词一览](screenshot/content/短句翻译.png)
 
 #### 3.1.4 整句翻译 + 自动播放语音
 
 - D 键 / 3 次 F 键: 整句翻译
 
-![整句翻译](docs/public/screenshot/content/整句翻译.png)
+![整句翻译](screenshot/content/整句翻译.png)
 
 #### 3.1.5 生词一览
 
 - 展示文章中出现的所有生词
 - 可以预习、复习、剔除生词
 
-![生词一览](docs/public/screenshot/content/生词一览.png)
+![生词一览](screenshot/content/生词一览.png)
 
 ### 3.2 高亮设置
 
@@ -85,7 +85,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="docs/public/screenshot/popup/置顶插件.png"></img>
+      <img width="300" src="screenshot/popup/置顶插件.png"></img>
     </td>
     <td>
       <ul>
@@ -113,13 +113,13 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 - **发音次数**：在自动发音的前提下，**连续播放**几次，可以设置 1-3 次，默认 1 次
 - **单词长度**：至少几个字符认定为**有效单词**。用来**减少无效词汇或缩略语干扰**，默认为 4
 
-![高亮设置](docs/public/screenshot/popup/高亮设置.png)
+![高亮设置](screenshot/popup/高亮设置.png)
 -->
 
 <table>
   <tr>
     <td>
-      <img width="300" src="docs/public/screenshot/popup/点击图标-高亮设置.png"></img>
+      <img width="300" src="screenshot/popup/点击图标-高亮设置.png"></img>
     </td>
     <td>
       <ul>
@@ -155,7 +155,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 - 选择等级： 请选择最接近个人水平的等级
 - 导入、导出：
 
-![单词设置](docs/public/screenshot/options/单词设置.jpg)
+![单词设置](screenshot/options/单词设置.jpg)
 
 #### 3.3.2 等级词库
 
@@ -165,7 +165,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 可以在等级词汇表格里，**查看单词释义**，并**增加生词**（不认识的单词），**增加熟词**（已认识的单词）。
 
-![等级词库](docs/public/screenshot/options/等级词库.png)
+![等级词库](screenshot/options/等级词库.png)
 
 #### 3.3.3 词库快筛
 
@@ -178,17 +178,17 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
   - **左键点击：增加熟词(已认识)**
   - **右键点击：展示单词释义。**
 
-![词库快筛](docs/public/screenshot/options/词库快筛.png)
+![词库快筛](screenshot/options/词库快筛.png)
 
 #### 3.3.4 个人词库
 
 - **已认识的单词**
 
-![个人词库-已认识的单词](docs/public/screenshot/options/个人词库-已认识的单词.png)
+![个人词库-已认识的单词](screenshot/options/个人词库-已认识的单词.png)
 
 - **不认识的单词**
 
-![个人词库-不认识的单词](docs/public/screenshot/options/个人词库-不认识的单词.png)
+![个人词库-不认识的单词](screenshot/options/个人词库-不认识的单词.png)
 
 <!-- ## 提交 bug/建议反馈
 

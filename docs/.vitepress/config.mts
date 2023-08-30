@@ -18,9 +18,9 @@ export default defineConfig({
     logo: { src: "/hl.svg", width: 24, height: 24 },
 
     nav: [
-      // { text: "首页", link: "/" },
-      // { text: "安装教程", link: "/setup-tutorial" },
-      // { text: "使用教程", link: "/use-tutorial" },
+      { text: "首页", link: "/" },
+      { text: "使用教程", link: "https://gitee.com/wamich/personal-vocabulary/blob/main/README.md" },
+      { text: "建议反馈", link: "https://gitee.com/wamich/personal-vocabulary/issues" },
     ],
 
     // sidebar: [
@@ -60,4 +60,5 @@ export default defineConfig({
     },
     outlineTitle: "本页",
   },
+  outDir: '../gh-pages'
 });
