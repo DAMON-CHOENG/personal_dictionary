@@ -36,10 +36,43 @@
   }
 }
 
-#app header {
-  .VPNavBar.top {
-    // padding: 0 16px;
+.custom-doc-class {
+  @media (min-width: 1440px) {
+    .VPDoc:not(.has-sidebar) .container {
+      max-width: calc(1104px + 200px) !important;
+    }
+    .VPDoc:not(.has-sidebar) .content {
+      max-width: calc(784px + 200px) !important;
+    }
   }
+
+  .VPDoc.has-aside .content-container {
+    max-width: calc(688px + 200px) !important;
+  }
+
+  kbd {
+    background-color: black;
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 2px;
+  }
+
+  h4 {
+    margin-top: 16px;
+    font-size: 18px;
+    list-style: upper-roman;
+  }
+
+  table {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+  }
+
+  p {}
+}
+
+#app header {
   .social-links a.VPSocialLink {
     width: 36px;
     height: 36px;
@@ -48,7 +81,6 @@
     }
   }
 }
-
 
 footer.VPFooter {
   padding: 16px !important;

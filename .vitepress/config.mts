@@ -13,14 +13,20 @@ export default defineConfig({
 
   head: [["link", { rel: "icon", href: "/hl.svg" }]],
 
+  rewrites: {},
+
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: { src: "/hl.svg", width: 24, height: 24 },
+    outline: "deep",
 
     nav: [
       { text: "首页", link: "/" },
-      { text: "使用教程", link: "https://gitee.com/wamich/personal-vocabulary/blob/main/README.md" },
-      { text: "建议反馈", link: "https://gitee.com/wamich/personal-vocabulary/issues" },
+      { text: "使用教程", link: "./README" },
+      {
+        text: "建议反馈",
+        link: "https://gitee.com/wamich/personal-vocabulary/issues",
+      },
     ],
 
     // sidebar: [
@@ -49,7 +55,7 @@ export default defineConfig({
 
     footer: {
       // message: "",
-      copyright: "Copyright © 2023-现在 | 沪ICP备2023021618号 ",
+      copyright: "Copyright © 2023-present | 沪 ICP 备 2023021618 号 ",
     },
 
     lastUpdatedText: "最后更新",
@@ -60,5 +66,4 @@ export default defineConfig({
     },
     outlineTitle: "本页",
   },
-  outDir: '../gh-pages'
 });

@@ -1,3 +1,8 @@
+---
+layout: doc
+pageClass: custom-doc-class
+---
+
 # [个人词库](https://mingchang.wang)
 
 ## 一、介绍
@@ -31,69 +36,18 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 - Chrome 应用商店下载（申请中）
 - <span style="background-color: yellow;">TODO:</span> Firefox
-- 本地下载 [安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。注意：本地安装需要开启 Chrome 开发者设置选项。
+- 本地下载 [安装包](./public/extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。注意：本地安装需要开启 Chrome 开发者设置选项。
 
 ## 三、使用说明
 
-### 3.1 阅读展示
+### 1. 插件设置
 
-以 [Vue 开发文档](https://vuejs.org/) 和 [环球时报](https://www.globaltimes.cn/) 为例：(或其他技术类、新闻类英文网站)
-
-#### 3.1.1 高亮生词 + 自动播放发音
-
-- 空格键: 删除生词，取消高亮
-
-> 高亮样式(红色背景)
-> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义-vue.jpg)
-
-> 高亮样式(灰色下划线)
-> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义.png)
-
-#### 3.1.2 查询单词 + 自动播放发音
-
-- <kbd>A</kbd> 键: 查询鼠标所在单词释义
-- <kbd>Space</kbd> 键:
-  - 加入生词，同时高亮
-  - 剔除生词，同时取消高亮
-
-> 高亮样式(红色背景)
-> ![单词释义](screenshot/content/查询单词释义-vue.jpg)
-
-> 高亮样式(灰色下划线)
-> ![单词释义](screenshot/content/查询单词释义.png)
-
-#### 3.1.3 短句翻译 + 自动播放语音
-
-- <kbd>S</kbd> 键: 翻译鼠标所在短句
-  ![生词一览](screenshot/content/短句翻译.png)
-
-#### 3.1.4 整句翻译 + 自动播放语音
-
-- <kbd>D</kbd> 键: 翻译鼠标所在整句
-
-![整句翻译](screenshot/content/整句翻译.png)
-
-#### 3.1.5 整句翻译 + 自动播放语音
-
-- <kbd>F</kbd> 键: 先选择文本，再按 <kbd>F</kbd> 键翻译选择内容
-
-![整句翻译](screenshot/content/整句翻译.png)
-
-#### 3.1.6 生词一览
-
-- 展示文章中出现的所有生词
-- 可以预习、复习、剔除生词
-
-![生词一览](screenshot/content/生词一览.png)
-
-### 3.2 高亮设置
-
-#### 3.2.1 置顶插件
+#### a. 置顶插件
 
 <table>
   <tr>
     <td>
-      <img width="300" src="screenshot/popup/置顶插件.png"></img>
+      <img width="300" src="screenshot/popup/置顶插件.png" />
     </td>
     <td>
       <ul>
@@ -104,7 +58,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
   </tr>
 </table>
 
-#### 3.2.2 设置功能
+#### b. 功能设置
 
 <!--
 - **高亮**：
@@ -127,15 +81,15 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="screenshot/popup/点击图标-高亮设置.png"></img>
+      <img width="300" src="screenshot/popup/点击图标-高亮设置.png" />
     </td>
     <td>
       <ul>
         <li><b>高亮</b>：
           <ul>
             <li><b>颜色</b>：由于存在浅色和深色等主题，建议选择<b>中性灰色</b>。</li>
-            <li><b>样式</b>：为尽量不改动原文样式，且不让高亮显得特别突兀，样式只支持 <b>3选1</b>。</li>
-            <li><b>策略</b>：<b>动态策略</b>实时高亮网页中视野范围内的单词；<b>全文策略</b>高亮网页内所有单词。</li>
+            <li><b>样式</b>：尽量不改动原文样式，不让高亮显得突兀，样式只支持 <b>3选1</b>。</li>
+            <li><b>策略</b>：<b>动态策略</b>实时高亮视野范围内的单词；<b>全文策略</b>高亮网页内所有单词。</li>
           </ul>
         </li>
         <li><b>快捷键</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> 作为快捷键，因为左手放在键盘上更方便。
@@ -149,24 +103,77 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
           </ul>
         </li>
         <li><b>文本翻译引擎</b>：对短句、整句、选区进行翻译，可选择<b>有道、谷歌</b>翻译引擎。</li>
-        <li><b>自动发音</b>：对单词、短句、整句，是否继续自动发音，<b>视觉、听觉组合加强记忆</b>。</li>
+        <li><b>自动发音</b>：对单词、短句、整句，自动发音，<b>视觉+听觉组合强化记忆</b>。</li>
         <li><b>发音次数</b>：在自动发音的前提下，<b>连续播放</b>几次，可以设置 1-3 次，默认 1 次。</li>
-        <li><b>单词长度</b>：至少几个字符认定为<b>有效单词</b>。用来<b>减少无效词汇或缩略语干扰</b>，默认为 4。</li>
+        <li><b>单词长度</b>：<b>有效单词</b>至少几个字符,用来<b>减少</b>无效词汇或缩略语<b>干扰</b>，默认为 4。</li>
       </ul>
     </td>
   </tr>
 </table>
 
-### 3.3 词库管理
+### 2. 阅读展示
 
-#### 3.3.1 单词设置
+以 [Vue 开发文档](https://vuejs.org/) 和 [环球时报](https://www.globaltimes.cn/) 为例：(或其他技术类、新闻类英文网站)
+
+#### a. 高亮生词 + 自动发音
+
+- 空格键: 删除生词，取消高亮
+
+<span style="background-color: #FDD0D0;">高亮样式</span>(红色背景)
+
+> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义-vue.jpg)
+
+<span style="border-bottom: 1px solid gray;">高亮样式</span>(灰色下划线)
+
+> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义.png)
+
+#### b. 查询单词 + 自动发音
+
+- <kbd>A</kbd> 键: 查询鼠标所在单词释义
+- <kbd>Space</kbd> 键:
+  - 加入生词，同时高亮
+  - 剔除生词，同时取消高亮
+
+> 高亮样式(红色背景)
+> ![单词释义](screenshot/content/查询单词释义-vue.jpg)
+
+> 高亮样式(灰色下划线)
+> ![单词释义](screenshot/content/查询单词释义.png)
+
+#### c. 短句翻译 + 自动发音
+
+- <kbd>S</kbd> 键: 翻译鼠标所在短句
+  ![生词一览](screenshot/content/短句翻译.png)
+
+#### d. 整句翻译 + 自动发音
+
+- <kbd>D</kbd> 键: 翻译鼠标所在整句
+
+![整句翻译](screenshot/content/整句翻译.png)
+
+#### e. 选择翻译 + 自动发音
+
+- <kbd>F</kbd> 键: 1.先选择文本，2.再按 <kbd>F</kbd> 键翻译选择内容
+
+![整句翻译](screenshot/content/整句翻译.png)
+
+#### f. 生词一览
+
+- 展示文章中出现的所有生词
+- 可以预习、复习、剔除生词
+
+![生词一览](screenshot/content/生词一览.png)
+
+### 3. 词库管理
+
+#### a. 单词设置
 
 - 选择等级： 选择最接近个人水平的等级
 - 导入、导出：
 
 ![单词设置](screenshot/options/单词设置.jpg)
 
-#### 3.3.2 等级词库
+#### b. 等级词库
 
 **词库等级按照考试等级的词汇量数量进行分级。**
 
@@ -176,7 +183,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ![等级词库](screenshot/options/等级词库.png)
 
-#### 3.3.3 词库快筛
+#### c. 词库快筛
 
 是等级词库的筛选方式的**另一种快捷实现**。简单快速，适用于想尽快完善个人词库的急性子同学。
 
@@ -189,7 +196,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ![词库快筛](screenshot/options/词库快筛.png)
 
-#### 3.3.4 个人词库
+#### d. 个人词库
 
 - 展示**已认识的单词**
 
