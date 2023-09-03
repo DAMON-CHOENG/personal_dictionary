@@ -13,8 +13,6 @@ export default defineConfig({
 
   head: [["link", { rel: "icon", href: "/hl.svg" }]],
 
-  rewrites: {},
-
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: { src: "/hl.svg", width: 24, height: 24 },
@@ -22,7 +20,7 @@ export default defineConfig({
 
     nav: [
       { text: "首页", link: "/" },
-      { text: "使用教程", link: "./README" },
+      { text: "使用教程", link: "/README" },
       {
         text: "建议反馈",
         link: "https://gitee.com/wamich/personal-vocabulary/issues",

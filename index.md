@@ -13,10 +13,10 @@ hero:
   actions:
     - theme: brand
       text: Chrome/Edge 插件下载
-      link: extension-releases/person-vocabulary.zip
+      link: ./extension-releases/person-vocabulary.zip
     - theme: alt
       text: 使用教程
-      link: ./README.md
+      link: /README.md
     - theme: alt
       text: 建议反馈
       link: https://gitee.com/wamich/personal-vocabulary/issues

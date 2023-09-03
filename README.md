@@ -36,7 +36,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 - Chrome 应用商店下载（申请中）
 - <span style="background-color: yellow;">TODO:</span> Firefox
-- 本地下载 [安装包](./public/extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。注意：本地安装需要开启 Chrome 开发者设置选项。
+- 本地下载 [安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。注意：本地安装需要开启 Chrome 开发者设置选项。
 
 ## 三、使用说明
 
@@ -47,7 +47,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="screenshot/popup/置顶插件.png" />
+      <img width="300" src="./screenshot/popup/置顶插件.png" />
     </td>
     <td>
       <ul>
@@ -81,7 +81,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="screenshot/popup/点击图标-高亮设置.png" />
+      <img width="300" src="./screenshot/popup/点击图标-高亮设置.png" />
     </td>
     <td>
       <ul>
