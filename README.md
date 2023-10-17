@@ -1,15 +1,10 @@
----
-layout: doc
-pageClass: custom-doc-class
----
-
-# [个人词库](https://mingchang.wang)
+# 使用教程
 
 ## 一、介绍
 
-这是一款浏览器（Chrome/Edge）插件。
+这是一款构建「**个人词库**」的浏览器（Chrome/Edge）插件。
 
-### 起因
+### 目的
 
 为了解决英语阅读中，因词汇量不足，频繁查询词典，打断阅读节奏，耐心耗尽的问题。
 
@@ -17,7 +12,7 @@ pageClass: custom-doc-class
 
 **高亮网页中的英文生词，提供单词释义及快捷交互，以最小干扰的方式，建立个人词库。**
 
-持续的使用过程中，词库逐渐完善匹配，可以更精确地高亮英文网页中生词，为用户带来源源不断的正向反馈。
+在持续的使用过程中，词库逐渐完善匹配，更加精确地高亮英文网页中生词，**为用户带来源源不断的正向反馈**。
 
 ### 类似插件
 
@@ -34,9 +29,10 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ## 二、安装教程
 
-- Chrome 应用商店下载（申请中）
-- <span style="background-color: yellow;">TODO:</span> Firefox
-- 本地下载 [安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。注意：本地安装需要开启 Chrome 开发者设置选项。
+- [Chrome 应用商店](https://chrome.google.com/webstore/detail/%E4%B8%AA%E4%BA%BA%E8%AF%8D%E5%BA%93%E9%AB%98%E4%BA%AE%E7%94%9F%E8%AF%8D/ecneibafmplgkfjomcbbgbajkleanoml) 在线安装
+- 本地下载 [安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。本地安装需要开启 Chrome 开发者设置选项。
+<img width="720" src="./screenshot/chrome-dev-mode.png" />
+<!-- - <span style="background-color: yellow;">TODO:</span> Firefox -->
 
 ## 三、使用说明
 
@@ -47,7 +43,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="./screenshot/popup/置顶插件.png" />
+      <img width="420" src="./screenshot/popup/置顶插件.png" />
     </td>
     <td>
       <ul>
@@ -81,7 +77,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="300" src="./screenshot/popup/点击图标-高亮设置.png" />
+      <img width="360" src="./screenshot/popup/点击图标-高亮设置.png" />
     </td>
     <td>
       <ul>
@@ -89,23 +85,23 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
           <ul>
             <li><b>颜色</b>：由于存在浅色和深色等主题，建议选择<b>中性灰色</b>。</li>
             <li><b>样式</b>：尽量不改动原文样式，不让高亮显得突兀，样式只支持 <b>3选1</b>。</li>
-            <li><b>策略</b>：<b>动态策略</b>实时高亮视野范围内的单词；<b>全文策略</b>高亮网页内所有单词。</li>
+            <li><b>策略</b>：<b>全文策略</b>高亮网页内所有单词；<b>动态策略</b>实时高亮视野范围内的单词。</li>
           </ul>
         </li>
-        <li><b>快捷键</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> 作为快捷键，因为左手放在键盘上更方便。
+        <li><b>快捷键</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>Q</kbd> 作为快捷键，因为左手放在键盘上更方便。
           <ul>
+            <li><b>A键</b>: <b>查询单词</b>。在单词上按 <kbd>A</kbd> 键。</li>
             <li><b>空格键</b>：当出现单词释义时，<kbd>Space</kbd>可快速<b>增加生词</b>、<b>删除生词</b>。</li>
-            <li><b>A键</b>: <b>查单词</b>。在单词上按 <kbd>A</kbd> 键。</li>
-            <li><b>S键</b>: <b>翻译短句</b>，通常指逗号分隔的短句。在单词上按 <kbd>S</kbd> 键。
+            <li><b>S键</b>: <b>翻译短句</b>，通常指逗号分隔的短句。在单词所在段落上按 <kbd>S</kbd> 键。
             </li>
-            <li><b>D键</b>: <b>翻译整句</b>。在单词上按 <kbd>D</kbd> 键。</li>
-            <li><b>F键</b>: <b>翻译选区</b>。先选择要翻译的文本，再按 <kbd>F</kbd> 键翻译。</li>
+            <li><b>D键</b>: <b>翻译整句</b>。在单词所在段落上按 <kbd>D</kbd> 键。</li>
+            <li><b>F键</b>: <b>翻译选区</b>。选择要翻译的文本，再按 <kbd>F</kbd> 键翻译。</li>
           </ul>
         </li>
-        <li><b>文本翻译引擎</b>：对短句、整句、选区进行翻译，可选择<b>有道、谷歌</b>翻译引擎。</li>
-        <li><b>自动发音</b>：对单词、短句、整句，自动发音，<b>视觉+听觉组合强化记忆</b>。</li>
-        <li><b>发音次数</b>：在自动发音的前提下，<b>连续播放</b>几次，可以设置 1-3 次，默认 1 次。</li>
-        <li><b>单词长度</b>：<b>有效单词</b>至少几个字符,用来<b>减少</b>无效词汇或缩略语<b>干扰</b>，默认为 4。</li>
+        <li><b>自动发音</b>：对单词、短句、整句，自动发音，<b>视听结合</b>强化记忆。</li>
+        <li><b>发音次数</b>：自动发音时，<b>连续播放</b>几次，默认 1 次。</li>
+        <li><b>翻译引擎</b>：选择翻译供应商，对短句、整句、选区进行翻译。</li>
+        <!-- <li><b>单词长度</b>：<b>有效单词</b>至少几个字符,用来<b>减少</b>无效词汇或缩略语<b>干扰</b>，默认为 4。</li> -->
       </ul>
     </td>
   </tr>
@@ -117,14 +113,16 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 #### a. 高亮生词 + 自动发音
 
-- 空格键: 删除生词，取消高亮
+- 鼠标悬浮在高亮词汇时，展示释义
+- <kbd>Space</kbd> 键: 删除生词，取消高亮
 
-<span style="background-color: #FDD0D0;">高亮样式</span>(红色背景)
+<!-- <span style="background-color: #FDD0D0;">高亮样式</span>(红色背景)
 
-> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义-vue.jpg)
+> ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义-vue.jpg) -->
 
-<span style="border-bottom: 1px solid gray;">高亮样式</span>(灰色下划线)
+<!-- <span style="border-bottom: 1px solid gray;">高亮样式</span>(灰色下划线) -->
 
+> <span style="background-color: #c8c0ff;">高亮样式</span>(背景)
 > ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义.png)
 
 #### b. 查询单词 + 自动发音
@@ -134,10 +132,10 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
   - 加入生词，同时高亮
   - 剔除生词，同时取消高亮
 
-> 高亮样式(红色背景)
-> ![单词释义](screenshot/content/查询单词释义-vue.jpg)
+<!-- > 高亮样式(红色背景)
+> ![单词释义](screenshot/content/查询单词释义-vue.jpg) -->
 
-> 高亮样式(灰色下划线)
+> <span style="border-bottom: 1px solid gray;">高亮样式</span>(下划线)
 > ![单词释义](screenshot/content/查询单词释义.png)
 
 #### c. 短句翻译 + 自动发音
@@ -155,7 +153,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 - <kbd>F</kbd> 键: 1.先选择文本，2.再按 <kbd>F</kbd> 键翻译选择内容
 
-![整句翻译](screenshot/content/整句翻译.png)
+![整句翻译](screenshot/content/选择翻译.png)
 
 #### f. 生词一览
 
@@ -169,10 +167,11 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 #### a. 单词设置
 
 - 选择等级： 选择最接近个人水平的等级
-- 导入、导出：
+- 词库导入、导出
 
-![单词设置](screenshot/options/单词设置.jpg)
+![单词设置](screenshot/options/单词设置.png)
 
+<!--
 #### b. 等级词库
 
 **词库等级按照考试等级的词汇量数量进行分级。**
@@ -182,29 +181,32 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 可以在等级词汇表格里，**查看单词释义**，并**增加生词**（不认识的单词），**增加熟词**（已认识的单词）。
 
 ![等级词库](screenshot/options/等级词库.png)
+-->
 
-#### c. 词库快筛
+#### b. 词库快筛
 
-是等级词库的筛选方式的**另一种快捷实现**。简单快速，适用于想尽快完善个人词库的急性子同学。
+通过直接粗暴的方式进行快速筛选，一步到位建立个人词库 😄
 
-- 小于等于当前等级的词汇：
-  - **左键点击：增加生词(不认识)**
-  - **右键点击：展示单词释义。**
-- 大于当前等级的词汇：
-  - **左键点击：增加熟词(已认识)**
-  - **右键点击：展示单词释义。**
+**注意：各等级词汇已经过筛选！** 高等级的词汇不包括低等级的词汇，减少重复，便于自测。
+
+<!-- 是等级词库的筛选方式的**另一种快捷实现**。简单快速，适用于想尽快完善个人词库的急性子同学。 -->
+
+| 鼠标点击        | <= 当前等级    | > 当前等级     |
+| :-------------- | :------------- | :------------- |
+| <kbd>左键</kbd> | 表示**不认识** | 表示**已认识** |
+| <kbd>右键</kbd> | 查询单词释义   | 查询单词释义   |
 
 ![词库快筛](screenshot/options/词库快筛.png)
 
-#### d. 个人词库
+#### c. 个人词库
 
-- 展示**已认识的单词**
-
-![个人词库-已认识的单词](screenshot/options/个人词库-已认识的单词.png)
-
-- 展示**不认识的单词**
+- 展示<b>等级内「不认识」的单词</b>
 
 ![个人词库-不认识的单词](screenshot/options/个人词库-不认识的单词.png)
+
+- 展示<b>等级外「已认识」的单词</b>
+
+![个人词库-已认识的单词](screenshot/options/个人词库-已认识的单词.png)
 
 <!-- ## 提交 bug/建议反馈
 

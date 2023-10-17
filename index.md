@@ -12,14 +12,17 @@ hero:
     src: /logo-square.svg
   actions:
     - theme: brand
-      text: Chrome/Edge 插件下载
+      text: Chrome 应用商店
+      link: https://chrome.google.com/webstore/detail/%E4%B8%AA%E4%BA%BA%E8%AF%8D%E5%BA%93%E9%AB%98%E4%BA%AE%E7%94%9F%E8%AF%8D/ecneibafmplgkfjomcbbgbajkleanoml
+    - theme: alt
+      text: 本地下载
       link: ./extension-releases/person-vocabulary.zip
     - theme: alt
       text: 使用教程
       link: /README.md
-    - theme: alt
-      text: 建议反馈
-      link: https://gitee.com/wamich/personal-vocabulary/issues
+    # - theme: alt
+    #   text: 建议反馈
+    #   link: https://gitee.com/wamich/personal-vocabulary/issues
 
 features:
   - icon:

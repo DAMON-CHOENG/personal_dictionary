@@ -6,7 +6,7 @@ export default defineConfig({
   lang: "zh-CN",
   title: "个人词库",
   titleTemplate: "高亮生词",
-  description: "辅助英文阅读的浏览器插件",
+  description: "解决英文生词问题，辅助英文阅读的浏览器插件",
 
   lastUpdated: true,
   cleanUrls: true,
@@ -20,7 +20,8 @@ export default defineConfig({
 
     nav: [
       { text: "首页", link: "/" },
-      { text: "使用教程", link: "/README" },
+      // { text: "使用教程", link: "/README" },
+      { text: "隐私政策", link: "/Privacy" },
       {
         text: "建议反馈",
         link: "https://gitee.com/wamich/personal-vocabulary/issues",
