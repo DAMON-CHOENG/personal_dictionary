@@ -11,7 +11,26 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
 
-  head: [["link", { rel: "icon", href: "/hl.svg" }]],
+  head: [
+    ["link", { rel: "icon", href: "/hl.svg" }],
+    [
+      "script",
+      {
+        async: "",
+        src: "https://www.googletagmanager.com/gtag/js?id=G-38WMZRMCSW",
+      },
+    ],
+    [
+      "script",
+      {},
+      `
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-38WMZRMCSW');
+      `,
+    ],
+  ],
 
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
