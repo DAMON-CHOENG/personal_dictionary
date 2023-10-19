@@ -13,7 +13,7 @@ hero:
   actions:
     - theme: brand
       text: Chrome 应用商店
-      link: https://chrome.google.com/webstore/detail/%E4%B8%AA%E4%BA%BA%E8%AF%8D%E5%BA%93%E9%AB%98%E4%BA%AE%E7%94%9F%E8%AF%8D/ecneibafmplgkfjomcbbgbajkleanoml
+      link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
     - theme: alt
       text: 本地下载
       link: ./extension-releases/person-vocabulary.zip

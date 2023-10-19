@@ -10,9 +10,9 @@
 
 ### 功能
 
-**高亮网页中的英文生词，提供单词释义及快捷交互，以最小干扰的方式，建立个人词库。**
+- **高亮网页中的英文生词，提供单词释义及快捷交互，以最小干扰的方式，建立个人词库。**
 
-在持续的使用过程中，词库逐渐完善匹配，更加精确地高亮英文网页中生词，**为用户带来源源不断的正向反馈**。
+- 在持续的使用过程中，词库逐渐完善匹配，更加精确地高亮英文网页中生词，**为用户带来源源不断的正向反馈**。
 
 ### 类似插件
 
@@ -29,9 +29,10 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ## 二、安装教程
 
-- [Chrome 应用商店](https://chrome.google.com/webstore/detail/%E4%B8%AA%E4%BA%BA%E8%AF%8D%E5%BA%93%E9%AB%98%E4%BA%AE%E7%94%9F%E8%AF%8D/ecneibafmplgkfjomcbbgbajkleanoml) 在线安装
-- 本地下载 [安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。本地安装需要开启 Chrome 开发者设置选项。
-<img width="720" src="./screenshot/chrome-dev-mode.png" />
+- **在线安装**: [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
+- **本地安装**: [下载安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。**注意**：本地安装需要开启 Chrome 开发者设置选项。
+  <img width="720" src="./screenshot/chrome-dev-mode.png" />
+
 <!-- - <span style="background-color: yellow;">TODO:</span> Firefox -->
 
 ## 三、使用说明
@@ -81,14 +82,16 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
     </td>
     <td>
       <ul>
-        <li><b>高亮</b>：
+        <li><b>标记高亮生词</b>: 高亮当前网页中的生词，默认快捷键 <kbd>Alt</kbd>+<kbd>U</kbd>。</li>
+        <li><b>设置与数据同步</b>: 打开<a href="#_3-词库管理">词库管理页面</a>。</li>
+        <li><b>高亮设置</b>：
           <ul>
             <li><b>颜色</b>：由于存在浅色和深色等主题，建议选择<b>中性灰色</b>。</li>
             <li><b>样式</b>：尽量不改动原文样式，不让高亮显得突兀，样式只支持 <b>3选1</b>。</li>
             <li><b>策略</b>：<b>全文策略</b>高亮网页内所有单词；<b>动态策略</b>实时高亮视野范围内的单词。</li>
           </ul>
         </li>
-        <li><b>快捷键</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>Q</kbd> 作为快捷键，因为左手放在键盘上更方便。
+        <li><b>快捷键说明</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>Q</kbd> 作为快捷键，因为左手放在键盘上更方便。
           <ul>
             <li><b>A键</b>: <b>查询单词</b>。在单词上按 <kbd>A</kbd> 键。</li>
             <li><b>空格键</b>：当出现单词释义时，<kbd>Space</kbd>可快速<b>增加生词</b>、<b>删除生词</b>。</li>
@@ -141,7 +144,8 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 #### c. 短句翻译 + 自动发音
 
 - <kbd>S</kbd> 键: 翻译鼠标所在短句
-  ![生词一览](screenshot/content/短句翻译.png)
+
+![生词一览](screenshot/content/短句翻译.png)
 
 #### d. 整句翻译 + 自动发音
 
@@ -191,7 +195,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 <!-- 是等级词库的筛选方式的**另一种快捷实现**。简单快速，适用于想尽快完善个人词库的急性子同学。 -->
 
-| 鼠标点击        | <= 当前等级    | > 当前等级     |
+| 鼠标点击        | ≤ 当前等级     | > 当前等级     |
 | :-------------- | :------------- | :------------- |
 | <kbd>左键</kbd> | 表示**不认识** | 表示**已认识** |
 | <kbd>右键</kbd> | 查询单词释义   | 查询单词释义   |
