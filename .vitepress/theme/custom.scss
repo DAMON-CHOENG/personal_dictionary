@@ -89,3 +89,14 @@ footer.VPFooter {
 .VPHome {
   padding-bottom: 48px !important;
 }
+
+// 使用教程
+.btn-tutorial {
+  background-color: #008001;
+  color: white;
+}
+
+// 窄屏，顶部按钮
+.VPDocOutlineDropdown button {
+  border: none !important;
+}

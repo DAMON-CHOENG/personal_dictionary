@@ -17,7 +17,7 @@ hero:
     - theme: alt
       text: 本地下载
       link: ./extension-releases/person-vocabulary.zip
-    - theme: alt
+    - theme: btn-tutorial
       text: 使用教程
       link: /README.md
     # - theme: alt
