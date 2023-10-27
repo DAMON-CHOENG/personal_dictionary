@@ -73,7 +73,7 @@ export default defineConfig({
 
     footer: {
       // message: "",
-      copyright: "Copyright © 2023-present | 沪 ICP 备 2023021618 号 ",
+      copyright: "Copyright © 2023-Present | 沪 ICP 备 2023021618 号 ",
     },
 
     lastUpdatedText: "最后更新",
