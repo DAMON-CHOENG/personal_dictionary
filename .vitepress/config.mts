@@ -39,7 +39,7 @@ export default defineConfig({
 
     nav: [
       { text: "首页", link: "/" },
-      // { text: "使用教程", link: "/README" },
+      { text: "更新日志", link: "/UpdateLog" },
       { text: "隐私政策", link: "/Privacy" },
       {
         text: "建议反馈",

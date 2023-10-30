@@ -11,7 +11,7 @@ hero:
   image:
     src: /logo-square.svg
   actions:
-    - theme: brand
+    - theme: btn-chrome-store
       text: Chrome 应用商店
       link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
     - theme: alt
