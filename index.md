@@ -14,15 +14,12 @@ hero:
     - theme: btn-chrome-store
       text: Chrome 应用商店
       link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
+    # - theme: btn-edge-store
+    #   text: Edge 应用商店
+    #   link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
     - theme: alt
       text: 本地下载
-      link: ./extension-releases/person-vocabulary.zip
-    - theme: btn-tutorial
-      text: 使用教程
-      link: /README.md
-    # - theme: alt
-    #   text: 建议反馈
-    #   link: https://gitee.com/wamich/personal-vocabulary/issues
+      link: ./extension-releases/personal-vocabulary-0.3.11.zip
 
 features:
   - icon:

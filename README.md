@@ -30,7 +30,12 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 ## 二、安装教程
 
 - **在线安装**: [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
-- **本地安装**: [下载安装包](./extension-releases/person-vocabulary.zip)（适用于 Chrome、Edge），解压后安装。**注意**：本地安装需要开启 Chrome 开发者设置选项。
+- **本地安装**: [下载安装包](./extension-releases/personal-vocabulary-0.3.11.zip)（适用于 Chrome、Edge），
+  1. 解压 personal-vocabulary.zip 文件。
+  2. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
+  3. 勾选【开发者模式】
+  4. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
+
   <img width="720" src="./screenshot/chrome-dev-mode.png" />
 
 <!-- - <span style="background-color: yellow;">TODO:</span> Firefox -->
@@ -91,7 +96,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
             <li><b>策略</b>：<b>全文策略</b>高亮网页内所有单词；<b>动态策略</b>实时高亮视野范围内的单词。</li>
           </ul>
         </li>
-        <li><b>快捷键说明</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>Q</kbd> 作为快捷键，因为左手放在键盘上更方便。
+        <li><b>快捷键说明</b>：采用 <kbd>Space</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>Q</kbd> 作为快捷键，因为<b>左手放在键盘上更方便</b>。
           <ul>
             <li><b>A键</b>: <b>查询单词</b>。在单词上按 <kbd>A</kbd> 键。</li>
             <li><b>空格键</b>：当出现单词释义时，<kbd>Space</kbd>可快速<b>增加生词</b>、<b>删除生词</b>。</li>
