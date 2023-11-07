@@ -14,9 +14,9 @@ hero:
     - theme: btn-chrome-store
       text: Chrome 应用商店
       link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
-    # - theme: btn-edge-store
-    #   text: Edge 应用商店
-    #   link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
+    - theme: btn-edge-store
+      text: Edge 应用商店
+      link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
     - theme: alt
       text: 本地下载
       link: ./extension-releases/personal-vocabulary-0.3.11.zip
