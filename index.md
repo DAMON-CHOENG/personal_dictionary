@@ -19,7 +19,7 @@ hero:
       link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
     - theme: alt
       text: 本地下载
-      link: ./extension-releases/personal-vocabulary-0.3.12.zip
+      link: ./extension-releases/personal-vocabulary-0.3.12.1.zip
 
 features:
   - icon:

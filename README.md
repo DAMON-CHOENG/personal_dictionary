@@ -30,7 +30,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 ## 二、安装教程
 
 - **在线安装**: [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
-- **本地安装**: [下载安装包](./extension-releases/personal-vocabulary-0.3.12.zip)（适用于 Chrome、Edge），
+- **本地安装**: [下载安装包](./extension-releases/personal-vocabulary-0.3.12.1.zip)（适用于 Chrome、Edge），
   1. 解压 personal-vocabulary.zip 文件。
   2. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
   3. 勾选【开发者模式】
