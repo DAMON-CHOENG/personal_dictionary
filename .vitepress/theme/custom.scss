@@ -11,6 +11,10 @@
       p.text {
         font-size: 30px !important;
         line-height: 1.25 !important;
+
+        a.english-website {
+          color: #3451b2;
+        }
       }
 
       p.tagline {
@@ -60,10 +64,6 @@ table {
   margin-top: 8px !important;
   margin-bottom: 8px !important;
 }
-
-p {
-}
-// }
 
 #app header {
   .social-links a.VPSocialLink {

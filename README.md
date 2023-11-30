@@ -1,5 +1,11 @@
 # 使用教程
 
+## 简明视频教程
+
+- **快速上手** <iframe src="//player.bilibili.com/player.html?bvid=BV19c41197D3&page=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
+
+  <TTS />
+
 ## 一、介绍
 
 这是一款构建「**个人词库**」的浏览器（Chrome/Edge）插件。
@@ -13,10 +19,11 @@
 - **高亮网页中的英文生词，提供单词释义及快捷交互，以最小干扰的方式，建立个人词库。**
 
 - 在持续的使用过程中，词库逐渐完善匹配，更加精确地高亮英文网页中生词，**为用户带来源源不断的正向反馈**。
+<!--
 
 ### 类似插件
 
-Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ...
+Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ... -->
 
 <!--
 ### 背景
@@ -29,14 +36,18 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ## 二、安装教程
 
-- **在线安装**: [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
-- **本地安装**: [下载安装包](./extension-releases/personal-vocabulary-0.3.12.2.zip)（适用于 Chrome、Edge），
-  1. 解压 personal-vocabulary.zip 文件。
-  2. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
-  3. 勾选【开发者模式】
-  4. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
+- **在线安装**:
+  - [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
+  - [Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd)
+- **本地安装**:
 
-  <img width="720" src="./screenshot/chrome-dev-mode.png" />
+  - [下载安装包](./extension-releases/personal-vocabulary-0.3.13.zip)（适用于 Chrome、Edge）
+
+  1. 解压 personal-vocabulary.zip 文件。
+     <img width="720" src="./screenshot/chrome-dev-mode.png" />
+  1. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
+  1. 勾选【开发者模式】
+  1. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
 
 <!-- - <span style="background-color: yellow;">TODO:</span> Firefox -->
 
@@ -83,7 +94,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 <table>
   <tr>
     <td>
-      <img width="360" src="./screenshot/popup/点击图标-高亮设置.png" />
+      <img width="250" src="./screenshot/popup/点击图标-高亮设置.png" />
     </td>
     <td>
       <ul>
@@ -107,19 +118,30 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
           </ul>
         </li>
         <li><b>自动发音</b>：对单词、短句、整句，自动发音，<b>视听结合</b>强化记忆。</li>
-        <li><b>发音次数</b>：自动发音时，<b>连续播放</b>几次，默认 1 次。</li>
-        <li><b>翻译引擎</b>：选择翻译供应商，对短句、整句、选区进行翻译。</li>
+        <li><b>发音次数</b>：自动发音时，<b>连续朗读</b>多次，默认 1 次。</li>
+        <li>
+          <b>语音类型</b>：<b>内置语音</b>：TTS（文本转语音）、<b>在线语音</b>：有道
+          <ul>
+            <li>使用TTS时，可以<b>选择人声</b>、<b>调整语速</b>、部分选择支持<b>实时标记</b>当前单词</li>
+            <li>TTS声音包含<b>离线</b>和<b>在线</b>声音合成。离线速度快，在线质量更佳</li>
+          </ul>
+        </li>
+        <li><b>翻译引擎</b>：选择翻译服务商，对短句、整句、选区进行翻译。</li>
         <!-- <li><b>单词长度</b>：<b>有效单词</b>至少几个字符,用来<b>减少</b>无效词汇或缩略语<b>干扰</b>，默认为 4。</li> -->
       </ul>
     </td>
   </tr>
 </table>
 
+#### c. 缺失内置 TTS 的解决方案(Win) {#win-miss-tts}
+
+<WinMissTTS />
+
 ### 2. 阅读展示
 
 以 [Vue 开发文档](https://vuejs.org/) 和 [环球时报](https://www.globaltimes.cn/) 为例：(或其他技术类、新闻类英文网站)
 
-#### a. 高亮生词 + 自动发音
+#### a. 高亮生词
 
 - 鼠标悬浮在高亮词汇时，展示释义
 - <kbd>Space</kbd> 键: 删除生词，取消高亮
@@ -133,7 +155,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 > <span style="background-color: #c8c0ff;">高亮样式</span>(背景)
 > ![高亮生词-展示释义](screenshot/content/高亮生词-展示释义.png)
 
-#### b. 查询单词 + 自动发音
+#### b. 查询单词
 
 - <kbd>A</kbd> 键: 查询鼠标所在单词释义
 - <kbd>Space</kbd> 键:
@@ -146,19 +168,19 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 > <span style="border-bottom: 1px solid gray;">高亮样式</span>(下划线)
 > ![单词释义](screenshot/content/查询单词释义.png)
 
-#### c. 短句翻译 + 自动发音
+#### c. 短句翻译
 
 - <kbd>S</kbd> 键: 翻译鼠标所在短句
 
 ![生词一览](screenshot/content/短句翻译.png)
 
-#### d. 整句翻译 + 自动发音
+#### d. 整句翻译
 
 - <kbd>D</kbd> 键: 翻译鼠标所在整句
 
 ![整句翻译](screenshot/content/整句翻译.png)
 
-#### e. 选择翻译 + 自动发音
+#### e. 选择翻译
 
 - <kbd>F</kbd> 键: 1.先选择文本，2.再按 <kbd>F</kbd> 键翻译选择内容
 
@@ -217,8 +239,31 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ![个人词库-已认识的单词](screenshot/options/个人词库-已认识的单词.png)
 
+#### d. 高亮规则 {#highlight-rule}
+
+<HighlightRule />
+
 <!-- ## 提交 bug/建议反馈
 
 1.  新建 Issue -->
 
 <!-- ## 赞助作者 -->
+
+## 四、联系我们
+
+如果您有任何关于插件使用上的建议，请通过以下方式联系我们：
+
+电子邮件：<wamich@126.com>
+
+<script setup>
+  import WinMissTTS from './comp/win-miss-tts.md';
+  import HighlightRule from './comp/highlight-rule.md';
+  import TTS from './comp/tts.md';
+</script>
+
+<style module>
+iframe {
+  width: 360px;
+  aspect-ratio: 16/9;
+}
+</style>
