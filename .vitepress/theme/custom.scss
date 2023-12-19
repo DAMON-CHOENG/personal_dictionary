@@ -46,23 +46,25 @@
   max-width: calc(688px + 200px) !important;
 }
 
-kbd {
-  background-color: black;
-  color: white;
-  padding-left: 5px;
-  padding-right: 5px;
-  border-radius: 2px;
-}
+main.main {
+  kbd {
+    background-color: black;
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 2px;
+  }
 
-h4 {
-  margin-top: 16px;
-  font-size: 18px;
-  list-style: upper-roman;
-}
+  h4 {
+    margin-top: 16px;
+    font-size: 18px;
+    list-style: upper-roman;
+  }
 
-table {
-  margin-top: 8px !important;
-  margin-bottom: 8px !important;
+  table {
+    margin-top: 8px !important;
+    margin-bottom: 8px !important;
+  }
 }
 
 #app header {

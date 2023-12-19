@@ -11,7 +11,7 @@
   "author": "",
   "description": "",
   "dependencies": {
-    "sass": "^1.69.3",
-    "vitepress": "1.0.0-rc.22"
+    "sass": "^1.69.5",
+    "vitepress": "1.0.0-rc.31"
   }
 }

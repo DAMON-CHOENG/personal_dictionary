@@ -1,5 +1,38 @@
 # 更新日志
 
+## 0.3.14
+
+- 增加<b>移动端适配</b>: 采用 <kbd>点</kbd> <kbd>滑</kbd> <kbd>选</kbd> 作为快捷操作，<b>只需单手就能满足交互</b>。（当前仅支持安卓平台）
+
+<table>
+  <tr>
+    <td style="width:300px;">
+      <img src="./screenshot/popup/移动端快捷操作.png" />
+      <ul>
+        <li><kbd>点</kbd>: 点击单词，查看释义。</li>
+        <li><kbd>滑</kbd>: 滑动两个单词，翻译所在整句。</li>
+        <li><kbd>选</kbd>: 查询或翻译已选择内容。</li>
+      </ul>
+    </td>
+    <td>
+      <img src="./screenshot/android-pad.jpg" />
+    </td>
+  </tr>
+</table>
+
+- <b>定制选区高亮</b>，区分浏览器默认的选择高亮
+  ![自定义选区高亮](./screenshot/content/自定义高亮.png#max-width-720px)
+- <b>增加 2 种自动高亮规则</b>：
+  ![自定义选区高亮](./screenshot/options/高亮规则默认设置.png#max-width-720px)
+  - 网址中包含 en-us (英文)的网站
+  - 本插件使用阅读 PDF 文件的网址（来自火狐 GitHub）
+- Popup 选项，之前只支持一种高亮方式。
+  ![自定义选区高亮](./screenshot/popup/高亮样式组合.png#max-width-300px)
+  <div>由于存在浅色和深色等主题，现在支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="color: blue;">字体色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置。</div>
+  <div><b>注意</b>: 通过本插件打开PDF时，将只开启<b style="background-color: #c8c0ff;">背景高亮</b>。其他颜色对渲染有一定的冲突。</div>
+- 选项设置页，增加主页和使用教程跳转
+- 完善 PDF 文本断句
+
 ## 0.3.13
 
 - **插件设置**页面：新增**自动高亮规则**
@@ -64,4 +97,13 @@
 </script>
 
 <style module>
+img[src*="#max-width-720px"] {
+ max-width: 720px;
+}
+img[src*="#max-width-480px"] {
+ max-width: 480px;
+}
+img[src*="#max-width-300px"] {
+ max-width: 300px;
+}
 </style>
