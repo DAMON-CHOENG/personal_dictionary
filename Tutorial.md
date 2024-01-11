@@ -43,19 +43,26 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ### 本地安装
 
-- [下载安装包](./extension-releases/personal-vocabulary-0.3.14.1.zip)（适用于 Chrome、Edge）
+- [下载安装包](./extension-releases/personal-vocabulary-0.3.15.1.zip)（适用于 Chrome、Edge、[Kiwi For 安卓](#android-kiwi)）
 
 1. 解压 personal-vocabulary.zip 文件。
    <img width="720" src="./screenshot/chrome-dev-mode.png" />
-1. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
-1. 勾选【开发者模式】
-1. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
+2. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
+3. 勾选【开发者模式】
+4. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
 
-### 移动端安装 {#android-kiwi}
+### 移动端安装
+
+#### Android {#android-kiwi}
 
 - 去 [GitHub 下载 Kiwi 浏览器](https://github.com/kiwibrowser/src.next/releases/)（插件当前仅支持安卓平台，Kiwi 浏览器支持安装插件）
   ![kiwi扩展安装](./screenshot/kiwi/kiwi扩展安装.jpg#max-width-512px)
+- 设置 Kiwi： TODO:
 - 安装后，请查看[这里](/UpdateLog#0314)更新说明
+
+#### iOS {#ios-safari}
+
+- 开发中...
 
 ## 三、使用说明
 

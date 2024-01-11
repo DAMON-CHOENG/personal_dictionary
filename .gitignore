@@ -28,3 +28,7 @@ docs/.vitepress/cache
 dist
 .vitepress/cache
 .vitepress/dist.zip
+
+吹牛.md
+吹牛1.md
+deploy.sh

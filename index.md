@@ -12,14 +12,17 @@ hero:
     src: /logo-square.svg
   actions:
     - theme: btn-chrome-store
-      text: Chrome 应用商店
+      text: Chrome
       link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
     - theme: btn-edge-store
-      text: Edge 应用商店
+      text: Edge
       link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
+    # - theme: btn-safari-store
+    #   text: Safari
+    #   link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
     - theme: alt
       text: 本地下载
-      link: ./extension-releases/personal-vocabulary-0.3.14.1.zip
+      link: ./extension-releases/personal-vocabulary-0.3.15.1.zip
 
 features:
   - icon:
