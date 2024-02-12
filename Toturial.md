@@ -43,7 +43,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ### 本地安装
 
-- [下载安装包](./extension-releases/personal-vocabulary-0.3.15.1.zip)（适用于 Chrome、Edge）
+- [下载安装包](./extension-releases/personal-vocabulary-0.3.15.2.zip)（适用于 Chrome、Edge）
 
 1. 解压 personal-vocabulary.zip 文件。
    <img width="720" src="./screenshot/chrome-dev-mode.png" />
@@ -110,7 +110,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
           <ul>
             <li>
               <div><b>样式</b>: 由于存在浅色和深色等主题，支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="color: blue;">字体色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置。</div>
-              <div>注意: 通过本插件打开PDF时，将只开启<b style="background-color: #c8c0ff;">背景高亮</b>。其他颜色对渲染有一定的冲突。</div>
+              <div>注意: 通过插件打开PDF时，仅支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置。<b style="color: blue;">字体色</b>对渲染有冲突。</div>
             </li>
             <li><b>策略</b>: <b>全文策略</b>高亮网页内所有单词；<b>动态策略</b>实时高亮视野范围内的单词。</li>
           </ul>

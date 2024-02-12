@@ -1,12 +1,19 @@
 # 更新日志
 
+## 0.3.15.2
+
+- TTS 选择时 增加推荐标签、优化选择顺序
+- PDF 高亮颜色调整：通过插件打开 PDF 时，仅支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置，<b style="color: blue;">字体色</b>对渲染 PDF 有冲突。
+- 突出显示连接词，区分<b style="border-bottom: 2px dotted black;">并列连词</b>（and, or 等）和<b style="border-bottom: 3px double black;">从句连词</b>（that, which 等）
+- Safari 移动端 UI 优化
+
 ## 0.3.15
 
-- 突出显示关系代词（增加视觉辅助效果，弥补非母语的语感不足）
+- 突出显示连接词（增加视觉辅助效果，弥补非母语的语感不足）
 - 完善移动端交互，更自然地滑动选择整句
 - 优化移动端管理页面（功能有取舍，增加横屏竖屏显示内容区分）
 - 解决插件样式冲突
-- pdf 中的连词解析(初步完成)
+- PDF 中的连字(Ligature)解析(初步完成)
 - 增加适配 Safari(iOS/Mac)，开发中
 
 ## 0.3.14
