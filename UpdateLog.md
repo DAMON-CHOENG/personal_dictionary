@@ -1,10 +1,18 @@
 # 更新日志
 
+## 0.3.15.3
+
+- 完善 pdf 连词下划线：<b style="border-bottom: 2px dotted black;">并列连词</b>、<b style="border-bottom: 3px double black;">从句连词</b>
+- 移动端点击文字限制英文 <!-- (TODO: 再验证) -->
+- popup 页优先展示当前平台操作提示
+- 高亮背景色优化：解决 background-clip 与高亮背景色冲突
+
 ## 0.3.15.2
 
 - TTS 选择时 增加推荐标签、优化选择顺序
+- **高亮样式**增加支持<b style="background-color: #c8c0ff66;">背景色</b>、<b style="color: #0000ff66;">字体色</b>、<b style="border-bottom: 1px solid #ff000033;">下划线</b>透明度
 - PDF 高亮颜色调整：通过插件打开 PDF 时，仅支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置，<b style="color: blue;">字体色</b>对渲染 PDF 有冲突。
-- 突出显示连接词，区分<b style="border-bottom: 2px dotted black;">并列连词</b>（and, or 等）和<b style="border-bottom: 3px double black;">从句连词</b>（that, which 等）
+- 弥补非母语的语感不足，突出显示连接词，区分<b style="border-bottom: 2px dotted black;">并列连词</b>（and, or 等）和<b style="border-bottom: 3px double black;">从句连词</b>（that, which 等）
 - Safari 移动端 UI 优化
 
 ## 0.3.15
@@ -16,7 +24,7 @@
 - PDF 中的连字(Ligature)解析(初步完成)
 - 增加适配 Safari(iOS/Mac)，开发中
 
-## 0.3.14
+## 0.3.14 {#android-adapt}
 
 - 增加<b>移动端适配</b>: 采用 <kbd>点</kbd> <kbd>滑</kbd> <kbd>选</kbd> 作为快捷操作，<b>只需单手就能满足交互</b>。（当前仅支持安卓平台）
 
