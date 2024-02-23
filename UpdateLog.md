@@ -1,5 +1,13 @@
 # 更新日志
 
+## 0.3.16
+
+- 增加 自动、亮色、暗色主题切换（方便夜间阅读和黑色页面阅读）
+- 增加 iframe 支持（如：在邮箱内打开英文邮件）
+- 支持 iOS 端的 Safari（适用 iPhone、iPad），请前往 App Store 下载安装
+- 修复安卓 Kiwi 打开插件设置页，关闭时不能回到此前此页面的问题
+- UI 功能调整：在单词释义面板中，删除发音按钮，改为点击单词发音。因为，第一，移动端（手机）屏幕较小，有 2 个按钮不容易点；第二，单词释义面板中其他单词也是点击发音，更为统一。
+
 ## 0.3.15.3
 
 - 完善 pdf 连词下划线：<b style="border-bottom: 2px dotted black;">并列连词</b>、<b style="border-bottom: 3px double black;">从句连词</b>
@@ -9,7 +17,7 @@
 
 ## 0.3.15.2
 
-- TTS 选择时 增加推荐标签、优化选择顺序
+- **TTS** 选择时 增加**推荐标签**、优化**选择顺序**
 - **高亮样式**增加支持<b style="background-color: #c8c0ff66;">背景色</b>、<b style="color: #0000ff66;">字体色</b>、<b style="border-bottom: 1px solid #ff000033;">下划线</b>透明度
 - PDF 高亮颜色调整：通过插件打开 PDF 时，仅支持<b style="background-color: #c8c0ff;">背景色</b>+<b style="border-bottom: 1px solid black;">下划线</b>组合设置，<b style="color: blue;">字体色</b>对渲染 PDF 有冲突。
 - 弥补非母语的语感不足，突出显示连接词，区分<b style="border-bottom: 2px dotted black;">并列连词</b>（and, or 等）和<b style="border-bottom: 3px double black;">从句连词</b>（that, which 等）

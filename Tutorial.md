@@ -36,48 +36,48 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
 
 ## 二、安装教程
 
-### 在线安装
+### 1. 在线安装
 
 - [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)
 - [Edge 应用商店](https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd)
+- [App Store](https://apps.apple.com/cn/app/个人词库/id6475354792)
 
-### 本地安装
+### 2. iOS 移动端安装 {#ios-safari}
 
-- [下载安装包](./extension-releases/personal-vocabulary-0.3.15.3.zip)（适用于 Chrome、Edge、[Kiwi For 安卓](#android-kiwi)）
+- 直接打开链接 [个人词库 in App Store](https://apps.apple.com/cn/app/个人词库/id6475354792)，或者
+- 进入 App Store，搜索“个人词库”，点击安装
+  ![iOS扩展安装](./screenshot/ios/appstore.jpg#max-width-512px)
 
-1. 解压 personal-vocabulary.zip 文件。
-   <img width="720" src="./screenshot/chrome-dev-mode.png" />
-2. 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
-3. 勾选【开发者模式】
-4. 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
+### 3. 安卓 移动端安装 {#android-kiwi}
 
-### 移动端安装
+- a. 下载 **Kiwi** 浏览器（可安装 Chrome 插件，可**在线安装**或**本地安装**）
 
-#### Android {#android-kiwi}
+  - [GitHub Releases](https://github.com/kiwibrowser/src.next/releases/)（需科学上网），或者
+  - [Kiwi 浏览器中文网](https://kiwibrowsercn.github.io/)（选择合适的镜像地址下载）
 
-- 下载 **Kiwi** 浏览器（插件当前仅支持安卓平台，**Kiwi** 浏览器支持安装插件）
-
-  - [GitHub Releases](https://github.com/kiwibrowser/src.next/releases/)（需科学上网）
-  - [Kiwi 浏览器中文网](https://kiwibrowsercn.github.io/)（选择合适的镜像地址）
-
-- 在 **Kiwi** 中安装插件
+- b. 在 **Kiwi** 中安装插件
 
   - 点击“**...**”(地址栏最右侧图标)，点击“**扩展程序**”，打开扩展程序页面: **kiwi://extensions**
-  - A：**在线安装**：（需科学上网）选择“**三 扩展程序**”，访问 Chrome 应用商店搜索**个人词库**
-  - B：**手动安装**：
-    - 勾选开发者模式
-    - 点击按钮【 +(from .zip/.crx/.user.js) 】
-    - 选择下载的插件.zip 文件
-
-  ![kiwi扩展安装](./screenshot/kiwi/kiwi扩展安装.jpg#max-width-512px)
+  - 安装
+    - **在线安装**：（需科学上网）选择“**三 扩展程序**”，访问 Chrome 应用商店搜索**个人词库**
+    - **手动安装**：
+      - [下载离线安装包](./extension-releases/personal-vocabulary-0.3.16.zip)（适用于 Chrome、Edge、[Kiwi For 安卓](#android-kiwi)）
+      - 勾选开发者模式，点击按钮 <button style="border: 1px solid gray;">+(from .zip/.crx/.user.js)</button>
+      - 选择刚下载的 .zip 文件，安装完成的示意图：
+        ![kiwi扩展安装](./screenshot/kiwi/kiwi扩展安装.jpg#max-width-512px)
 
   <!-- - 设置 Kiwi： TODO: -->
 
 - 安装后，请查看[这里](/UpdateLog#android-adapt)更新说明
 
-#### iOS {#ios-safari}
+### 4. 本地安装
 
-- 开发中...
+- [下载离线安装包](./extension-releases/personal-vocabulary-0.3.16.zip)（仅适用于 Chrome、Edge、[Kiwi](#android-kiwi)）
+- 解压 personal-vocabulary.zip 文件。
+  <img width="720" src="./screenshot/chrome-dev-mode.png" />
+- 复制 URL: **chrome://extensions/**，打开【扩展程序】页面
+- 勾选【开发者模式】
+- 点击【加载已解压的扩展程序】，选择第一步解压后的文件目录
 
 ## 三、使用说明
 
@@ -159,7 +159,7 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
               <img width="250" src="./screenshot/popup/移动端快捷操作.png" />
               <ul>
                 <li><b>点</b>: 点击单词，查看释义。</li>
-                <li><b>滑</b>: 滑动两个单词，翻译所在整句。</li>
+                <li><b>滑</b>: 滑动单词，翻译整句。</li>
                 <li><b>选</b>: 查询或翻译已选择内容。</li>
               </ul>
             </li>
@@ -181,9 +181,14 @@ Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译 ..
   </tr>
 </table>
 
-#### c. 缺失内置 TTS 的解决方案(Win) {#win-miss-tts}
+#### c. Windows 下缺失内置 TTS 的解决方案 {#win-miss-tts}
 
 <WinMissTTS />
+
+#### d. Windows 下 Edge 浏览器，选择文本出现“微型菜单”，导致 <kbd>F</kbd> 快捷键无效的解决方案{#win-mini-menu}
+
+- Edge 设置 -> 外观 -> 选择文本时的微型菜单 -> **关闭「选择文本时显示迷你菜单」**
+  <img width="720" src="./screenshot/win-mini-menu.jpg" />
 
 ### 2. 阅读展示
 

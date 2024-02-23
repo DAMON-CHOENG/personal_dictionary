@@ -85,20 +85,25 @@ footer.VPFooter {
   padding-bottom: 48px !important;
 }
 
-// 使用教程
+// chrome
 .btn-chrome-store {
   background-color: purple;
   color: white;
 }
 
-// 使用教程
+// edge
 .btn-edge-store {
   background-color: green;
   color: white;
 }
-// 使用教程
-.btn-safari-store {
+// safari
+.btn-safari {
   background-color: blue;
+  color: white;
+}
+// kiwi
+.btn-kiwi {
+  background-color: darkorange;
   color: white;
 }
 

@@ -17,12 +17,15 @@ hero:
     - theme: btn-edge-store
       text: Edge
       link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
-    # - theme: btn-safari-store
-    #   text: Safari
-    #   link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
-    - theme: alt
-      text: 本地下载
-      link: ./extension-releases/personal-vocabulary-0.3.15.3.zip
+    - theme: btn-safari
+      text: Safari(iOS)
+      link: https://apps.apple.com/cn/app/个人词库/id6475354792
+    - theme: btn-kiwi
+      text: Kiwi(安卓)
+      link: ./Tutorial#android-kiwi
+    # - theme: alt
+    #   text: 本地下载
+    #   link: ./extension-releases/personal-vocabulary-0.3.16.zip
 
 features:
   - icon:
