@@ -1,5 +1,5 @@
 访问任意网站时，如果存在匹配的**域名**或**包含**规则，插件会自动进行高亮。
-![高亮规则](../screenshot/highlight-rule.png#max-width-720px)
+![高亮规则](../screenshot/highlight-rule.png#max-width-720px){data-zoomable}
 
 - 规则如下：
 
@@ -34,9 +34,10 @@
 
 <style module>
 img[src*="#max-width-720px"] {
- max-width: 720px;
+  width: 100%;
+  max-width: 720px;
 }
 img[src*="#width-360px"] {
- width: 360px;
+  width: 360px;
 }
 </style>

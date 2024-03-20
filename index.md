@@ -6,11 +6,17 @@ pageClass: custom-home-class
 hero:
   name: "个人词库"
   text: "\n背过很多单词，阅读依然没有提升？\n无数低效时间，无数重复脑力劳动？\n痛苦、烦恼、沮丧、然习得性无助？\n现在，\n找喜欢的<a class='english-website' href='/EnglishOnline'>英文网站</a>，Try Me"
-  tagline: "无打断式阅读，渐进式构建个人词库。\n解决阅读中，生词打断节奏，耐心尽耗的问题。\n但是，\n仍然需要你的强烈的、猛烈的英文阅读的 Passion !"
+  tagline: "无打断式阅读，渐进式构建个人词库。\n解决阅读中，生词打断节奏，耐心尽耗的问题。\n但是，\n仍然需要你强而猛烈的英文阅读的 Passion !"
   # \n专注解决生词，不解决语法，不解决长难句。
   image:
     src: /logo-square.svg
   actions:
+    # - theme: brand
+    #   text: 开始
+    #   link: ./Tutorial
+    # - theme: alt
+    #   text: 下载
+    #   link: ./Download
     - theme: btn-chrome-store
       text: Chrome
       link: https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml
@@ -19,13 +25,10 @@ hero:
       link: https://microsoftedge.microsoft.com/addons/detail/egcempkdcpieaobaboopdpfkehceccbd
     - theme: btn-safari
       text: Safari(iOS)
-      link: https://apps.apple.com/cn/app/个人词库/id6475354792
+      link: https://apps.apple.com/cn/app/id6475354792
     - theme: btn-kiwi
       text: Kiwi(安卓)
-      link: ./Tutorial#android-kiwi
-    # - theme: alt
-    #   text: 本地下载
-    #   link: ./extension-releases/personal-vocabulary-0.3.16.zip
+      link: ./Tutorial/Android
 
 features:
   - icon:

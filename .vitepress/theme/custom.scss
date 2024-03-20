@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
   --vp-home-hero-name-color: transparent;
   --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #bd34fe 30%, #41d1ff);
@@ -7,7 +11,13 @@
 
 .custom-home-class {
   #VPContent {
+    .VPHome {
+      padding-bottom: 24px !important;
+      margin-bottom: 24px !important;
+    }
+
     div.main {
+      // 主要说明
       p.text {
         font-size: 30px !important;
         line-height: 1.25 !important;
@@ -15,11 +25,34 @@
         a.english-website {
           color: #3451b2;
         }
-      }
 
+        @media screen and (max-width: 500px) {
+          font-size: 20px !important;
+        }
+      }
+      // 灰色说明
       p.tagline {
         font-size: 20px !important;
         line-height: 1.25 !important;
+
+        @media screen and (max-width: 500px) {
+          font-size: 15px !important;
+        }
+      }
+      div.actions {
+        .action {
+          @media screen and (max-width: 500px) {
+            padding: 4px !important;
+          }
+
+          a {
+            @media screen and (max-width: 500px) {
+              padding: 0 10px !important;
+              line-height: 30px !important;
+              font-size: 12px !important;
+            }
+          }
+        }
       }
     }
 
@@ -32,19 +65,41 @@
   }
 }
 
-// .custom-doc-class {
-@media (min-width: 1440px) {
-  .VPDoc:not(.has-sidebar) .container {
-    max-width: calc(1104px + 200px) !important;
-  }
-  .VPDoc:not(.has-sidebar) .content {
-    max-width: calc(784px + 200px) !important;
+footer.VPFooter {
+  padding: 16px !important;
+
+  p.copyright {
+    margin-bottom: 0;
   }
 }
 
-.VPDoc.has-aside .content-container {
-  max-width: calc(688px + 200px) !important;
+footer.VPDocFooter {
+  margin-top: 24px !important;
 }
+
+#VPContent {
+  .VPDoc.has-aside {
+    .container {
+      .content {
+        padding-bottom: 24px !important;
+      }
+    }
+  }
+}
+
+// .custom-doc-class {
+// @media (min-width: 1440px) {
+//   .VPDoc:not(.has-sidebar) .container {
+//     max-width: calc(1104px + 200px) !important;
+//   }
+//   .VPDoc:not(.has-sidebar) .content {
+//     max-width: calc(784px + 200px) !important;
+//   }
+// }
+
+// .VPDoc.has-aside .content-container {
+//   max-width: calc(688px + 200px) !important;
+// }
 
 main.main {
   kbd {
@@ -77,14 +132,6 @@ main.main {
   }
 }
 
-footer.VPFooter {
-  padding: 16px !important;
-}
-
-.VPHome {
-  padding-bottom: 48px !important;
-}
-
 // chrome
 .btn-chrome-store {
   background-color: purple;
@@ -110,4 +157,12 @@ footer.VPFooter {
 // 窄屏，顶部按钮
 .VPDocOutlineDropdown button {
   border: none !important;
+}
+
+.medium-zoom-overlay {
+  z-index: 30;
+}
+
+.medium-zoom-image {
+  z-index: 31;
 }

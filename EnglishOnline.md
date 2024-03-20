@@ -47,7 +47,7 @@
 
 ## 更多
 
-[跳转【沉浸式翻译】网站收集的英文站点](https://immersivetranslate.com/docs/sites/)
+[跳转「沉浸式翻译」网站收集的英文站点](https://immersivetranslate.com/docs/sites/)
 
 <!-- ## 国外英文网站 -->
 

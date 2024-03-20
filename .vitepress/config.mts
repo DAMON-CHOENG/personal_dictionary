@@ -1,9 +1,46 @@
-import { defineConfig } from "vitepress";
+import { DefaultTheme, defineConfig } from "vitepress";
 import { giteeSvg } from "./gitee-svg";
+
+const miniSearch: DefaultTheme.LocalSearchOptions["miniSearch"] = {
+  options: {
+    processTerm: (term) => {
+      // @ts-ignore
+      const segmenter = Intl.Segmenter && new Intl.Segmenter("zh", { granularity: "word" });
+      if (!segmenter) return term;
+      const tokens = new Set<string>();
+      for (const seg of segmenter.segment(term)) {
+        const segment = seg.segment as string;
+        if (segment.length >= 2) tokens.add(segment);
+        if (/[A-Z]+/g.test(segment)) tokens.add(segment.toLowerCase());
+      }
+      return [...tokens];
+    },
+  },
+};
+
+const zhSearchLocales: DefaultTheme.LocalSearchOptions["locales"] = {
+  root: {
+    translations: {
+      button: {
+        buttonText: "搜索文档",
+        buttonAriaLabel: "搜索文档",
+      },
+      modal: {
+        noResultsText: "无法找到相关结果",
+        resetButtonTitle: "清除查询条件",
+        footer: {
+          selectText: "选择",
+          navigateText: "切换",
+          closeText: "关闭",
+        },
+      },
+    },
+  },
+};
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  lang: "zh-CN",
+  lang: "zh-Hans",
   title: "个人词库",
   titleTemplate: "高亮生词",
   description: "解决英文生词问题，辅助英文阅读的浏览器插件",
@@ -39,32 +76,51 @@ export default defineConfig({
 
     nav: [
       { text: "首页", link: "/" },
-      { text: "使用教程", link: "/Tutorial" },
-      { text: "更新日志", link: "/UpdateLog" },
+      { text: "使用教程", link: "/Tutorial/" },
+      { text: "更新日志", link: "/UpdateLog/" },
       { text: "英文Online", link: "/EnglishOnline" },
       { text: "隐私政策", link: "/Privacy" },
       {
         text: "建议反馈",
         link: "https://gitee.com/wamich/personal-vocabulary/issues",
       },
+      { text: "联系我们", link: "/Contact" },
     ],
 
-    // sidebar: [
-    //   {
-    //     text: "安装教程",
-    //     collapsed: false,
-    //     items: [
-    //       { text: "安装教程", link: "/setup-tutorial" },
-    //     ],
-    //   },
-    //   {
-    //     text: "使用教程",
-    //     collapsed: false,
-    //     items: [
-    //       { text: "使用教程", link: "/use-tutorial" },
-    //     ],
-    //   },
-    // ],
+    sidebar: {
+      "/Tutorial": [
+        {
+          text: "桌面端",
+          collapsed: false,
+          items: [
+            { text: "Edge", link: "/Tutorial/Edge" },
+            { text: "Chrome", link: "/Tutorial/Chrome" },
+            { text: "Safari", link: "/Tutorial/Safari" },
+            { text: "使用教程", link: "/Tutorial/" },
+          ],
+        },
+        {
+          text: "移动端",
+          collapsed: false,
+          items: [
+            { text: "iOS", link: "/Tutorial/iOS" },
+            { text: "Android", link: "/Tutorial/Android" },
+            { text: "使用教程", link: "/Tutorial/Mobile" },
+          ],
+        },
+        { text: "常见问题", link: "/Tutorial/faq" },
+      ],
+
+      "/UpdateLog": [
+        {
+          text: "更新日志",
+          items: [
+            { text: "v0.4", link: "/UpdateLog/" },
+            { text: "v0.3", link: "/UpdateLog/0.3" },
+          ],
+        },
+      ],
+    },
 
     socialLinks: [
       {
@@ -89,24 +145,8 @@ export default defineConfig({
     search: {
       provider: "local",
       options: {
-        locales: {
-          zh: {
-            translations: {
-              button: {
-                buttonText: "搜索文档",
-                buttonAriaLabel: "搜索文档",
-              },
-              modal: {
-                noResultsText: "无法找到相关结果",
-                resetButtonTitle: "清除查询条件",
-                footer: {
-                  selectText: "选择",
-                  navigateText: "切换",
-                },
-              },
-            },
-          },
-        },
+        locales: { ...zhSearchLocales },
+        miniSearch,
       },
     },
   },

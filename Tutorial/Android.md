@@ -1,0 +1,47 @@
+# Android
+
+## 安装
+
+### 1. 下载 **Kiwi** 浏览器（可以安装插件）
+
+- [GitHub Releases](https://github.com/kiwibrowser/src.next/releases/) 需科学上网，或者
+- [Kiwi 浏览器中文网](https://kiwibrowsercn.github.io/) 选择镜像地址下载
+
+### 2. 在 **Kiwi** 中安装插件
+
+- 点击<MoreOutlined :class="isDark ? 'bg-gray-700' : 'bg-gray-200'" class="inline-block text-[20px] align-baseline" />(地址栏最右侧图标)，点击“**扩展程序**”，打开扩展程序页面: **kiwi://extensions**
+
+- **在线安装** (需科学上网)：
+
+  - 点击<span :class="isDark ? 'bg-gray-700' : 'bg-gray-200'" class="px-1"><MenuOutlined class="inline-block text-[14px] align-[2px]" /> **扩展程序**</span>，访问 [Chrome 应用商店](https://chrome.google.com/webstore/detail/ecneibafmplgkfjomcbbgbajkleanoml)，搜索“**个人词库**”
+
+- **手动安装**：
+
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.4.0.zip)，适用于 Chrome、Edge、Kiwi
+
+  2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
+
+  3. 选择下载的 .zip 文件，安装完成如图：
+
+     ![kiwi扩展安装](../screenshot/kiwi/kiwi扩展安装.jpg#max-width-512px){data-zoomable}
+
+  <!-- - 设置 Kiwi： TODO: -->
+
+## 简明视频
+
+- 支持：**安卓手机**、**安卓平板**
+
+待录制，与 iOS 安装方式不一致，但使用方式一致
+
+<script setup>
+  import { MoreOutlined, MenuOutlined } from "@ant-design/icons-vue";
+  import { useData } from 'vitepress';
+  const { isDark } = useData();
+</script>
+
+<style module>
+img[src*="#max-width-512px"] {
+  width: 100%;
+  max-width: 512px;
+}
+</style>
