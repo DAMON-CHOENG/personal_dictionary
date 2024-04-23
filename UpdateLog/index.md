@@ -1,41 +1,32 @@
-# v0.5
+# v0.6
 
-## 0.5.1
+## 0.6.0
 
-### 语法分析
+### AI 语法分析
 
-- 增加: Kimi token 统计与计费
-  ![统计与计费](../screenshot/update/0.5.1-kimi-fee.png#max-width-512px){data-zoomable}
-- 修复: Kimi 内容缺失 bug
+- **免费**大模型**语法分析**效果展示：
+  ![AI 语法分析](../screenshot/update/0.6.0-ai.png#max-width-512px){data-zoomable}
 
-## 0.5.0
+- 在 **Kimi** 的基础上，增加**免费**大模型、**本地**(Ollama)大模型、**阿里千问**大模型
+  ![AI 大模型设置](../screenshot/update/0.6.0-ai-config-ollama.png#max-width-720px){data-zoomable}
 
-### 语法分析
+- **取消计费展示**，因为价格由大模型厂商决定可能随时变化
 
-**利用 Kimi AI，实现 chatGPT 的语法分析效果，强烈推荐!!!**
+### 优化「动态」策略
 
-**Kimi 有赠送的额度，请自行申请，每句分析不到 1 分钱，赠送额度可以用很久。**
+- 在网页内容特别多的情况下，有助于**提升性能**
+  ![高亮策略](../screenshot/update/0.6.0-dynamic.png#max-width-250px){data-zoomable}
 
-![AI 语法分析](../screenshot/update/0.5.0-kimi.png#max-width-512px){data-zoomable}
+### 增加「个人词库」按时间、字母排序功能
 
-### 依赖分析
+- 应用户 @Liberding 建议，增加排序展示
 
-**利用 Stanford coreNLP，分析词汇间依赖关系**
+### 其他
 
-支持切换中/英标注。**如中文标注翻译不准确**，请[联系我们](/Contact)。
-
-![NLP 依赖分析](../screenshot/update/0.5.0-corenlp.png#max-width-720px){data-zoomable}
-
-### 自定义快捷键
-
-![自定义快捷键](../screenshot/update/0.5.0-shortcut.png#max-width-300px){data-zoomable}
-
-- **取消 S 键翻译短句的功能，S 键修改为默认翻译整句。**
-- **原兜底选择的 F 键，由各自快捷键替代。**
-
-### 修复
-
-- 设置页面，弹窗无法关闭的问题。
+- 优化快捷键冲突，特别是 **GitHub** 中 **S 键** 冲突
+- 增加 ePub 电子书预览
+  ![ePub电子书](../screenshot/update/0.6.0-ePub.png#max-width-250px){data-zoomable}
+- 修复部分内嵌页面(iFrame)无法启用插件的问题
 
 <style module>
 img[src*="#max-width-720px"] {
@@ -44,7 +35,7 @@ img[src*="#max-width-720px"] {
 img[src*="#max-width-512px"] {
  max-width: 512px;
 }
-img[src*="#max-width-300px"] {
- max-width: 300px;
+img[src*="#max-width-250px"] {
+ max-width: 250px;
 }
 </style>

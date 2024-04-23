@@ -1,4 +1,4 @@
-# 常见问题 FAQ
+# 常见问题
 
 ## 普通文本（如 txt 文件）如何使用
 
@@ -6,7 +6,7 @@
 
 ## 安卓 为什么选择 Kiwi 浏览器
 
-Chrome、Edge 在安卓平台上均不支持插件，**Kiwi**与 Edge、Chrome 同源，支持安装插件。
+Chrome、Edge 在安卓平台上均不支持插件，**Kiwi** 与 Chrome 同源，支持安装插件。
 
 ## Win 缺失内置 TTS
 
@@ -18,7 +18,7 @@ Chrome、Edge 在安卓平台上均不支持插件，**Kiwi**与 Edge、Chrome �
 
 - Edge 设置 -> 外观 -> 选择文本时的微型菜单 -> **关闭「选择文本时显示迷你菜单」**
 
-  <img data-zoomable width="720" src="../screenshot/win-mini-menu.jpg" />
+  <img data-zoomable width="720" src="./screenshot/win-mini-menu.jpg" />
 
 ## PDF 无法使用
 
@@ -30,5 +30,5 @@ Chrome、Edge 在安卓平台上均不支持插件，**Kiwi**与 Edge、Chrome �
 推测为常用单词，故存储在浏览器本地（内部），可不经过服务端查询。
 
 <script setup>
-  import WinMissTTS from '../comp/WinMissTTS.vue';
+  import WinMissTTS from './comp/WinMissTTS.vue';
 </script>

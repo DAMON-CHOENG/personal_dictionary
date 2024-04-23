@@ -76,15 +76,16 @@ export default defineConfig({
 
     nav: [
       { text: "首页", link: "/" },
-      { text: "使用教程", link: "/Tutorial/" },
-      { text: "更新日志", link: "/UpdateLog/" },
-      { text: "英文Online", link: "/EnglishOnline" },
-      { text: "隐私政策", link: "/Privacy" },
+      { text: "教程", link: "/Tutorial/", activeMatch: "/Tutorial/" },
+      { text: "更新", link: "/UpdateLog/", activeMatch: "/UpdateLog/" },
+      { text: "FAQ", link: "/FAQ" },
+      { text: "英文", link: "/EnglishOnline" },
+      { text: "隐私", link: "/Privacy" },
       {
-        text: "建议反馈",
+        text: "建议",
         link: "https://gitee.com/wamich/personal-vocabulary/issues",
       },
-      { text: "联系我们", link: "/Contact" },
+      { text: "联系", link: "/Contact" },
     ],
 
     sidebar: {
@@ -108,14 +109,14 @@ export default defineConfig({
             { text: "使用教程", link: "/Tutorial/Mobile" },
           ],
         },
-        { text: "常见问题", link: "/Tutorial/faq" },
       ],
 
       "/UpdateLog": [
         {
           text: "更新日志",
           items: [
-            { text: "v0.5", link: "/UpdateLog/" },
+            { text: "v0.6", link: "/UpdateLog/" },
+            { text: "v0.5", link: "/UpdateLog/0.5" },
             { text: "v0.4", link: "/UpdateLog/0.4" },
             { text: "v0.3", link: "/UpdateLog/0.3" },
           ],
