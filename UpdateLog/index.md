@@ -26,7 +26,7 @@
 - 优化快捷键冲突，特别是 **GitHub** 中 **S 键** 冲突
 - 增加 ePub 电子书预览
   ![ePub电子书](../screenshot/update/0.6.0-ePub.png#max-width-250px){data-zoomable}
-- 修复部分内嵌页面(iFrame)无法启用插件的问题
+- 修复部分内嵌空白页面(iFrame)无法高亮的问题
 
 <style module>
 img[src*="#max-width-720px"] {
