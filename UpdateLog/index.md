@@ -1,32 +1,39 @@
-# v0.6
+# v0.7
 
-## 0.6.0
+## 0.7.0
 
 ### AI 语法分析
 
-- **免费**大模型**语法分析**效果展示：
-  ![AI 语法分析](../screenshot/update/0.6.0-ai.png#max-width-512px){data-zoomable}
+- 增加**多轮对话**功能
+  ![多轮对话](../screenshot/update/0.7.0-多轮对话.jpg){data-zoomable}
 
-- 在 **Kimi** 的基础上，增加**免费**大模型、**本地**(Ollama)大模型、**阿里千问**大模型
-  ![AI 大模型设置](../screenshot/update/0.6.0-ai-config-ollama.png#max-width-720px){data-zoomable}
+- 增加**浮动**或**固定** 2 种展示，自由切换
+  ![浮动](../screenshot/update/0.7.0-absolute.jpg){data-zoomable}
+  ![固定](../screenshot/update/0.7.0-fixed.jpg){data-zoomable}
 
-- **取消计费展示**，因为价格由大模型厂商决定可能随时变化
+- 增加**同步**
 
-### 优化「动态」策略
+### 生词侧边栏
 
-- 在网页内容特别多的情况下，有助于**提升性能**
-  ![高亮策略](../screenshot/update/0.6.0-dynamic.png#max-width-250px){data-zoomable}
+- 包括**有道、柯林斯、剑桥**等在线词典
 
-### 增加「个人词库」按时间、字母排序功能
+- 词典网站**快捷键【上下左右】方向键**
 
-- 应用户 @Liberding 建议，增加排序展示
+  ![固定](../screenshot/update/0.7.0-生词侧边栏.jpg){data-zoomable}
+
+### 翻译
+
+- 增加**连续翻译**。存在翻译的情况下，<kbd>W</kbd> 翻译上一句，<kbd>X</kbd> 翻译下一句
+
+  ![固定](../screenshot/update/0.7.0-连续翻译.jpg){data-zoomable}
+
+- **翻译位置调整**：改为默认在文字底部展示翻译
+
+  ![翻译默认底部](../screenshot/update/0.7.0-翻译默认底部.jpg){data-zoomable}
 
 ### 其他
 
-- 优化快捷键冲突，特别是 **GitHub** 中 **S 键** 冲突
-- 增加 ePub 电子书预览
-  ![ePub电子书](../screenshot/update/0.6.0-ePub.png#max-width-250px){data-zoomable}
-- 修复部分内嵌空白页面(iFrame)无法高亮的问题
+一些 bug 修复
 
 <style module>
 img[src*="#max-width-720px"] {
