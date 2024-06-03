@@ -1,48 +1,36 @@
-# v0.7
+# v0.8
 
-## 0.7.0
+## 0.8.0
+
+### 取词、取句
+
+- 提升准确性 🏅
 
 ### AI 语法分析
 
-- 增加**多轮对话**功能
-  ![多轮对话](../screenshot/update/0.7.0-多轮对话.jpg){data-zoomable}
+- 增加 **DeepSeek** AI 接口，与 **Kimi** 一并**推荐**
+  ![DeepSeek](../screenshot/update/0.8.0-deep-seek.png#max-width-600px){data-zoomable}
 
-- 增加**浮动**或**固定** 2 种展示，自由切换
-  ![浮动](../screenshot/update/0.7.0-absolute.jpg){data-zoomable}
-  ![固定](../screenshot/update/0.7.0-fixed.jpg){data-zoomable}
+- 免费 AI： 增加**百度**，提供阿里、百度 2 种免费服务
 
-- 增加**同步**
+### 侧边栏
 
-### 生词侧边栏
-
-- 包括**有道、柯林斯、剑桥**等在线词典
-
-- 词典网站**快捷键【上下左右】方向键**
-
-  ![固定](../screenshot/update/0.7.0-生词侧边栏.jpg){data-zoomable}
-
-### 翻译
-
-- 增加**连续翻译**。存在翻译的情况下，<kbd>W</kbd> 翻译上一句，<kbd>X</kbd> 翻译下一句
-
-  ![固定](../screenshot/update/0.7.0-连续翻译.jpg){data-zoomable}
-
-- **翻译位置调整**：改为默认在文字底部展示翻译
-
-  ![翻译默认底部](../screenshot/update/0.7.0-翻译默认底部.jpg){data-zoomable}
+- 增加**英文版在线词典**： **Collins(柯林斯)**、**Cambridge(剑桥)**、**Longman(朗文)**
+  ![侧边栏](../screenshot/update/0.8.0-online-english-dict.png#max-width-360px){data-zoomable}
 
 ### 其他
 
-一些 bug 修复
+- 增加**翻译发音**的配置项 ([**@警察叔叔就是这个人**](https://gitee.com/wamich/personal-vocabulary/issues/I9NBF7))
+  ![侧边栏](../screenshot/update/0.8.0-translation-switch.png#max-width-250px){data-zoomable}
 
 <style module>
-img[src*="#max-width-720px"] {
- max-width: 720px;
+img[src*="#max-width-600px"] {
+  max-width: 600px;
 }
-img[src*="#max-width-512px"] {
- max-width: 512px;
+img[src*="#max-width-360px"] {
+  max-width: 360px;
 }
 img[src*="#max-width-250px"] {
- max-width: 250px;
+  max-width: 250px;
 }
 </style>
