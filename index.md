@@ -6,10 +6,9 @@ pageClass: custom-home-class
 hero:
   name: "个人词库"
   text: "\n背过很多单词，阅读依然没有提升？\n无数低效时间，无数重复脑力劳动？\n痛苦、烦恼、沮丧、然习得性无助？\n现在，\n找喜欢的<a class='english-website' href='/EnglishOnline'>英文网站</a>，Try Me"
-  tagline: "无打断式阅读，渐进式构建个人词库。\n解决阅读中，生词打断节奏，耐心尽耗的问题。\n但是，\n仍然需要你强而猛烈的英文阅读的 Passion !"
-  # \n专注解决生词，不解决语法，不解决长难句。
+  tagline: "无中断式阅读，渐进式构建个人词库。\n解决阅读中，打乱节奏，耐心尽耗的问题。\n但是，\n仍然需要你强而猛烈的英文阅读的 Passion !"
   image:
-    src: /logo-square.svg
+    src: /keyboard.png
   actions:
     # - theme: brand
     #   text: 开始
@@ -31,28 +30,43 @@ hero:
       link: ./Tutorial/Android
 
 features:
+  - icon: A
+    title: 查词
+    details: "自动选择单词，直接展示释义"
+    target: "111"
+  - icon: S
+    title: 翻译
+    details: "自动选择语句，直接展示翻译"
+  - icon: D
+    title: 词法
+    details: "图形化展示，词汇之间依赖关系"
+  - icon: F
+    title: 语法
+    details: "利用大模型，自动分析语法"
   - icon:
-      src: /hl.svg
-    title: 标记高亮生词
-    details: "在浏览英文网站时，依据用户个人词库，高亮生词、展示释义、播放音频，声形结合加强记忆。"
+      src: /ant-highlight.svg
+    title: 高亮
+    details: "依据个人词库，精准高亮网页生词"
   - icon:
-      src: /book-dictionary-svgrepo-com.svg
-    title: 渐进式构建词库
-    details: "可以英文阅读过程中不断完善词库，也可以批量初始化词库。"
+      src: /ant-sound.svg
+    title: 朗读
+    details: "单词发音、语句朗读，视听结合"
   - icon:
-      src: /keyboard-svgrepo-com.svg
-    title: 快捷操作，细滑顺畅
-    details: "基本操作都可通过快捷键快速实现：增加生词、删除生词、直接查词、翻译短句、长句。"
+      src: /ant-clock.svg
+    title: 持续
+    details: "阅读过程中不断完善词库"
   - icon:
-      src: /cloud-database-hosting-svgrepo-com.svg
-    title: 云端实时同步
-    details: "所有的词汇记录都会在本地与云端备份。多台电脑设备可以相互同步。"
-  - icon:
-      src: /gui-plugin-svgrepo-com.svg
-    title: 相似插件
-    details: "Google 翻译、沉浸式翻译、ReLingo、在线词典助手、划词翻译..."
-  - icon:
-      src: /more-circle-svgrepo-com.svg
-    title: 更多
-    details: "更多细节等你发现。"
+      src: /ant-sync.svg
+    title: 同步
+    details: "生词、语境、语法在本地、云端同步"
 ---
+
+## 效果一览
+
+<ClientOnly>
+  <Demo />
+</ClientOnly>
+
+<script setup>
+import Demo from './comp/Demo.vue';
+</script>

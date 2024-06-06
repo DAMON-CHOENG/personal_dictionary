@@ -1,6 +1,6 @@
 <template lang="pug">
 ConfigProvider
-  a-steps(
+  Steps(
     size="small" 
     direction="horizontal" 
     :current="stepCurrent" 
@@ -8,7 +8,7 @@ ConfigProvider
     :responsive="false"
     :percent="stepPercent * 100"
   )
-  a-carousel(:infinite="false" arrows :beforeChange="beforeChange")
+  Carousel(:infinite="false" arrows :beforeChange="beforeChange")
     template(#prevArrow v-if="carouselCurr!==0")
       div(class="custom-slick-arrow left-0 z-10")
         LeftCircleOutlined
@@ -44,6 +44,7 @@ ConfigProvider
 import { computed, ref } from "vue";
 import { LeftCircleOutlined, RightCircleOutlined } from "@ant-design/icons-vue";
 import ConfigProvider from "./ConfigProvider.vue";
+import { Steps, Carousel } from "ant-design-vue";
 
 const stepItems = [
   {

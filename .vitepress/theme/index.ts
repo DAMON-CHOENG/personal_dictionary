@@ -1,15 +1,16 @@
 import DefaultTheme from "vitepress/theme";
-import { inBrowser, useRoute } from "vitepress";
+import { Theme, inBrowser, useRoute } from "vitepress";
 import mediumZoom from "medium-zoom";
 import { nextTick, watch } from "vue";
+import Layout from './Layout.vue'
 
 import "./custom.scss";
-import "ant-design-vue/dist/reset.css";
-
-import { Steps, Carousel } from "ant-design-vue";
+// import "ant-design-vue/dist/reset.css";
+// import { Steps, Carousel } from "ant-design-vue";
 
 export default {
-  ...DefaultTheme,
+  extends: DefaultTheme,
+  // Layout,
   setup() {
     const route = useRoute();
     watch(
@@ -22,7 +23,7 @@ export default {
     );
   },
   enhanceApp({ app, router, siteData }) {
-    app.use(Steps);
-    app.use(Carousel);
+    // app.use(Steps);
+    // app.use(Carousel);
   },
-};
+} as Theme;
