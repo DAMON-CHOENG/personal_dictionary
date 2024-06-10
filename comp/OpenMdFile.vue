@@ -1,0 +1,196 @@
+<template lang="pug">
+div(style="max-width: 900px; margin: auto;")
+  div(v-if="!fileOpened" class="pt-4")
+    UploadDragger(
+        class="shadow"
+        v-if="fileList.length === 0"
+        v-model:fileList="fileList"
+        name="file"
+        accept=".md"
+        :multiple="false"
+        :showUploadList="false"
+        :beforeUpload="beforeUpload"
+      )
+        p(class="ant-upload-drag-icon")
+          FileMarkdownOutlined
+        p(class="ant-upload-text font-bold") 打开 md 文件
+        p(class="ant-upload-hint")
+          | 点击或拖拽文件至此区域即可
+    div(class="flex gap-4 p-3 shadow mt-4" style="background-color: rgba(0,0,0,0.02);")
+      Card(title="CET4" style="width: 300px;")
+        template(#extra)
+          a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
+        div(class="flex flex-col gap-4")
+          Card(title="2023年12月")
+            div(class="flex justify-between")
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-1.md')") 第1套
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-2.md')") 第2套
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-3.md')") 第3套
+          Card(title="2023年6月")
+            div(class="flex justify-between")
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-1.md')") 第1套
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-2.md')") 第2套
+              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-3.md')") 第3套
+      Card(title="CET6" style="width: 300px;")
+        template(#extra)
+          a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
+        div(class="flex flex-col gap-4")
+          Card(title="2023年12月")
+            div(class="flex justify-between")
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-1.md')") 第1套
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-2.md')") 第2套
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-3.md')") 第3套
+          Card(title="2023年06月")
+            div(class="flex justify-between")
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-1.md')") 第1套
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-2.md')") 第2套
+              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-3.md')") 第3套
+  Spin(v-else :spinning="loading")
+    div(class="markdown-body p-6" v-html="markHtml")
+</template>
+
+<script setup lang="ts">
+import { FileMarkdownOutlined } from "@ant-design/icons-vue";
+import { Card, Spin, UploadDragger } from "ant-design-vue";
+import darkStyle from "github-markdown-css/github-markdown-dark.css?raw";
+import lightStyle from "github-markdown-css/github-markdown-light.css?raw";
+import { parse } from "marked";
+import { useData } from "vitepress";
+import { onMounted, onUnmounted, ref, watchEffect } from "vue";
+import queryString from "query-string";
+
+const { isDark } = useData();
+
+// 动态加载 CSS 文件的函数
+function loadMdStyle(href: string) {
+  let style = document.querySelector("style[github-markdown-css]");
+  if (!style) {
+    style = document.createElement("style");
+    style.setAttribute("github-markdown-css", "true");
+    document.head.appendChild(style);
+  }
+  style.textContent = href;
+}
+
+watchEffect(() => {
+  loadMdStyle(isDark.value ? darkStyle : lightStyle);
+});
+
+// 动态加载 CSS 文件的函数
+// function loadThemeStyles(href: string) {
+//   let link = document.querySelector("link[data-theme]") as HTMLLinkElement;
+//   if (link) {
+//     link.href = href;
+//   } else {
+//     link = document.createElement("link");
+//     link.rel = "stylesheet";
+//     link.href = href;
+//     link.setAttribute("data-theme", "true");
+//     document.head.appendChild(link);
+//   }
+// }
+
+const fileOpened = ref(false);
+
+const fileList = ref([]);
+
+watchEffect(() => {
+  if (fileList.value.length > 0) {
+    fileOpened.value = true;
+  }
+});
+
+const markHtml = ref("");
+const loading = ref(false);
+
+const beforeUpload = (file: File) => {
+  renderMdFile(file);
+  return false;
+};
+
+const readAsText = async (file: File) => {
+  return new Promise<string>((resolve, reject) => {
+    const reader = new FileReader();
+    reader.readAsText(file);
+    reader.onload = () => {
+      resolve(reader.result as string);
+    };
+    reader.onerror = (e) => {
+      console.error(e);
+      reject("文件解析失败");
+    };
+  });
+};
+
+const renderMdFile = async (file: File) => {
+  loading.value = true;
+  try {
+    const content = await readAsText(file);
+    renderMd(content || "");
+  } catch (error) {}
+  loading.value = false;
+};
+
+const fetchExamUrl = async (mdUrl: string) => {
+  const { origin, pathname } = location;
+  // 增加历史记录
+  history.pushState({}, "", origin + pathname + "?file=" + mdUrl);
+  // const fullUrl = queryString.stringifyUrl({
+  //   url: origin + pathname,
+  //   query: { file: mdUrl },
+  // });
+  // history.pushState({}, "", fullUrl);
+  renderMdUrl(mdUrl);
+};
+
+const renderMdUrl = async (url: string) => {
+  loading.value = true;
+  try {
+    const resp = await fetch(url);
+    const text = await resp.text();
+    renderMd(text);
+  } catch (error) {}
+  loading.value = false;
+};
+
+const renderMd = (text: string) => {
+  markHtml.value = parse(text || "") as string;
+  fileOpened.value = true;
+};
+
+const parseQuery = () => {
+  const parse = queryString.parseUrl(location.href);
+  if (parse.query.file) {
+    fileOpened.value = true;
+    renderMdUrl(parse.query.file as string);
+  } else {
+    fileOpened.value = false;
+    markHtml.value = "";
+  }
+};
+onMounted(() => {
+  parseQuery();
+  addEventListener("popstate", parseQuery);
+});
+onUnmounted(() => {
+  removeEventListener("popstate", parseQuery);
+});
+</script>
+
+<style scoped lang="scss">
+:deep(th:empty) {
+  display: none;
+}
+
+:deep(.markdown-body) {
+  p {
+    text-align: justify;
+  }
+
+  ol,
+  ul,
+  menu {
+    list-style-type: decimal;
+  }
+}
+</style>

@@ -67,6 +67,6 @@ features:
   <Demo />
 </ClientOnly>
 
-<script setup>
-import Demo from './comp/Demo.vue';
+<script setup lang="ts">
+import Demo from './comp/demo/Index.vue';
 </script>

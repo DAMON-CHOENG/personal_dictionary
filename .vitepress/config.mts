@@ -13,6 +13,7 @@ const miniSearch: DefaultTheme.LocalSearchOptions["miniSearch"] = {
         if (segment.length >= 2) tokens.add(segment);
         if (/[A-Z]+/g.test(segment)) tokens.add(segment.toLowerCase());
       }
+      // @ts-ignore
       return [...tokens];
     },
   },
@@ -80,6 +81,26 @@ export default defineConfig({
       { text: "更新", link: "/UpdateLog/", activeMatch: "/UpdateLog/" },
       { text: "FAQ", link: "/FAQ" },
       { text: "英文", link: "/EnglishOnline" },
+      {
+        text: "文件",
+        items: [
+          {
+            text: "Markdown",
+            target: "_blank",
+            link: "/preview/Markdown",
+          },
+          {
+            text: "PDF",
+            target: "_blank",
+            link: "https://mozilla.github.io/pdf.js/web/viewer.html?file=https://mingchang.wang/exapmle.pdf",
+          },
+          {
+            text: "ePub",
+            target: "_blank",
+            link: "https://app.flowoss.com/",
+          },
+        ],
+      },
       { text: "隐私", link: "/Privacy" },
       {
         text: "建议",
@@ -153,5 +174,9 @@ export default defineConfig({
         miniSearch,
       },
     },
+  },
+  sitemap: {
+    hostname: "https://mingchang.wang",
+    lastmodDateOnly: false,
   },
 });

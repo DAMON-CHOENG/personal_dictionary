@@ -1,49 +1,47 @@
 <template lang="pug">
-ConfigProvider
-  Steps(
-    size="small" 
-    direction="horizontal" 
-    :current="stepCurrent" 
-    :items="stepItems" 
-    :responsive="false"
-    :percent="stepPercent * 100"
-  )
-  Carousel(:infinite="false" arrows :beforeChange="beforeChange")
-    template(#prevArrow v-if="carouselCurr!==0")
-      div(class="custom-slick-arrow left-0 z-10")
-        LeftCircleOutlined
-    template(#nextArrow v-if="carouselCurr!==4")
-      div(class="custom-slick-arrow right-0 z-10")
-        RightCircleOutlined
-    div(class="img-wrapper")
-      img(src="../screenshot/ios/tutorial/enable1.jpg")
-      span(class="absolute text-[13px]" style="left: 8%; top: 89%;")
-        | 点击“大
-        span(class="text-[10px]") 小
-        | ”
-      span(class="absolute text-[13px]" style="left: 11%; top: 36.5%;") 点击“管理扩展”
-    div(class="img-wrapper")
-      img(src="../screenshot/ios/tutorial/enable2.jpg")
-      span(class="absolute text-[13px]" style="right: 8%; top: 25.9%;") 点击“允许”
-    div(class="img-wrapper")
-      img(src="../screenshot/ios/tutorial/auth3.jpg")
-      span(class="absolute text-[13px]" style="left: 8%; top: 89%;")
-        | 点击“大
-        span(class="text-[10px]") 小
-        | ”
-      span(class="absolute text-[13px]" style="left: 8%; top: 36.5%;") 点击“个人词库”
-    div(class="img-wrapper")
-      img(src="../screenshot/ios/tutorial/auth4.jpg")
-      span(class="absolute text-[13px] text-center left-1/2 -translate-x-1/2" style="top: 63%;") 点击“始终允许”
-    div(class="img-wrapper")
-      img(src="../screenshot/ios/tutorial/auth5.jpg")
-      span(class="absolute text-[13px] text-center left-1/2 -translate-x-1/2" style="top: 63%;") 在每个网站上始终允许
+Steps(
+  size="small" 
+  direction="horizontal" 
+  :current="stepCurrent" 
+  :items="stepItems" 
+  :responsive="false"
+  :percent="stepPercent * 100"
+)
+Carousel(:infinite="false" arrows :beforeChange="beforeChange")
+  template(#prevArrow v-if="carouselCurr!==0")
+    div(class="custom-slick-arrow left-0 z-10")
+      LeftCircleOutlined
+  template(#nextArrow v-if="carouselCurr!==4")
+    div(class="custom-slick-arrow right-0 z-10")
+      RightCircleOutlined
+  div(class="img-wrapper")
+    img(src="../screenshot/ios/tutorial/enable1.jpg")
+    span(class="absolute text-[13px]" style="left: 8%; top: 89%;")
+      | 点击“大
+      span(class="text-[10px]") 小
+      | ”
+    span(class="absolute text-[13px]" style="left: 11%; top: 36.5%;") 点击“管理扩展”
+  div(class="img-wrapper")
+    img(src="../screenshot/ios/tutorial/enable2.jpg")
+    span(class="absolute text-[13px]" style="right: 8%; top: 25.9%;") 点击“允许”
+  div(class="img-wrapper")
+    img(src="../screenshot/ios/tutorial/auth3.jpg")
+    span(class="absolute text-[13px]" style="left: 8%; top: 89%;")
+      | 点击“大
+      span(class="text-[10px]") 小
+      | ”
+    span(class="absolute text-[13px]" style="left: 8%; top: 36.5%;") 点击“个人词库”
+  div(class="img-wrapper")
+    img(src="../screenshot/ios/tutorial/auth4.jpg")
+    span(class="absolute text-[13px] text-center left-1/2 -translate-x-1/2" style="top: 63%;") 点击“始终允许”
+  div(class="img-wrapper")
+    img(src="../screenshot/ios/tutorial/auth5.jpg")
+    span(class="absolute text-[13px] text-center left-1/2 -translate-x-1/2" style="top: 63%;") 在每个网站上始终允许
 </template>
 
 <script setup lang="ts">
 import { computed, ref } from "vue";
 import { LeftCircleOutlined, RightCircleOutlined } from "@ant-design/icons-vue";
-import ConfigProvider from "./ConfigProvider.vue";
 import { Steps, Carousel } from "ant-design-vue";
 
 const stepItems = [

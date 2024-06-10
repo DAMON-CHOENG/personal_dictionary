@@ -210,7 +210,7 @@
 <HighlightRule />
 
 <script setup>
-  import HighlightRule from '../comp/highlight-rule.md';
+  import HighlightRule from '../comp/HighlightRule.md';
   import { onMounted } from 'vue';
 
   // URL 更新

@@ -51,16 +51,16 @@
 
 ### 查词
 
-![查词](./public/demo/查词.jpg)
+![查词](./comp/demo/assets/查词.jpg)
 
 ### 翻译+朗读
 
-![翻译+朗读](./public/demo/翻译+朗读.jpg)
+![翻译+朗读](./comp/demo/assets/翻译+朗读.jpg)
 
 ### 词法
 
-![词法](./public/demo/词法.jpg)
+![词法](./comp/demo/assets/词法.jpg)
 
 ### 语法
 
-![语法](./public/demo/语法.jpg)
+![语法](./comp/demo/assets/语法.jpg)
