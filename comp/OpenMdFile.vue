@@ -16,35 +16,34 @@ div(style="max-width: 900px; margin: auto;")
         p(class="ant-upload-text font-bold") 打开 md 文件
         p(class="ant-upload-hint")
           | 点击或拖拽文件至此区域即可
-    div(class="flex gap-4 p-3 shadow mt-4" style="background-color: rgba(0,0,0,0.02);")
-      Card(title="CET4" style="width: 300px;")
-        template(#extra)
-          a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
-        div(class="flex flex-col gap-4")
-          Card(title="2023年12月")
-            div(class="flex justify-between")
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-1.md')") 第1套
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-2.md')") 第2套
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-3.md')") 第3套
-          Card(title="2023年6月")
-            div(class="flex justify-between")
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-1.md')") 第1套
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-2.md')") 第2套
-              a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-3.md')") 第3套
-      Card(title="CET6" style="width: 300px;")
-        template(#extra)
-          a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
-        div(class="flex flex-col gap-4")
-          Card(title="2023年12月")
-            div(class="flex justify-between")
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-1.md')") 第1套
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-2.md')") 第2套
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-3.md')") 第3套
-          Card(title="2023年06月")
-            div(class="flex justify-between")
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-1.md')") 第1套
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-2.md')") 第2套
-              a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-3.md')") 第3套
+    Card(title="四六级真题" class="shadow mt-4" style="background-color: rgba(0, 0, 0, 0.01);")
+      template(#extra)
+        a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
+      div(class="flex gap-4")
+        Card(title="CET4" style="width: 300px;")
+          div(class="flex flex-col gap-4")
+            Card(title="2023年12月")
+              div(class="flex justify-between")
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-1.md')") 第1套
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-2.md')") 第2套
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-3.md')") 第3套
+            Card(title="2023年6月")
+              div(class="flex justify-between")
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-1.md')") 第1套
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-2.md')") 第2套
+                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-3.md')") 第3套
+        Card(title="CET6" style="width: 300px;")
+          div(class="flex flex-col gap-4")
+            Card(title="2023年12月")
+              div(class="flex justify-between")
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-1.md')") 第1套
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-2.md')") 第2套
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-3.md')") 第3套
+            Card(title="2023年06月")
+              div(class="flex justify-between")
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-1.md')") 第1套
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-2.md')") 第2套
+                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-3.md')") 第3套
   Spin(v-else :spinning="loading")
     div(class="markdown-body p-6" v-html="markHtml")
 </template>
