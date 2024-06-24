@@ -1,56 +1,60 @@
 <template lang="pug">
 div(style="max-width: 900px; margin: auto;")
-  div(v-if="!fileOpened" class="pt-4")
+  div(class="pt-4")
     UploadDragger(
         class="shadow"
-        v-if="fileList.length === 0"
         v-model:fileList="fileList"
         name="file"
         accept=".md"
         :multiple="false"
         :showUploadList="false"
         :beforeUpload="beforeUpload"
+        :disabled="loading"
       )
-        p(class="ant-upload-drag-icon")
-          FileMarkdownOutlined
-        p(class="ant-upload-text font-bold") 打开 md 文件
-        p(class="ant-upload-hint")
-          | 点击或拖拽文件至此区域即可
-    Card(title="四六级真题" class="shadow mt-4" style="background-color: rgba(0, 0, 0, 0.01);")
+        div(class="flex justify-center items-center gap-2")
+          p(class="ant-upload-drag-icon !mb-0")
+            FileMarkdownOutlined
+          div
+            p(class="ant-upload-text font-bold") 打开 md 文件
+            p(class="ant-upload-hint")
+              | 点击或拖拽文件至此区域即可
+
+    Card(v-if="!fileOpened" title="四六级真题" class="shadow mt-4" style="background-color: rgba(0, 0, 0, 0.01);")
       template(#extra)
-        a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank") 贡献
+        a(href="https://gitee.com/wamich/cet46-exam-md" target="_blank" class="!text-[#ff6767] font-semibold") 贡献
       div(class="flex gap-4")
         Card(title="CET4" style="width: 300px;")
           div(class="flex flex-col gap-4")
             Card(title="2023年12月")
               div(class="flex justify-between")
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-1.md')") 第1套
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-2.md')") 第2套
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-3.md')") 第3套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-1.md')") 第1套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-2.md')") 第2套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.12/cet4-2023-12-3.md')") 第3套
             Card(title="2023年6月")
               div(class="flex justify-between")
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-1.md')") 第1套
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-2.md')") 第2套
-                a(@click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-3.md')") 第3套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-1.md')") 第1套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-2.md')") 第2套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET4/2023.06/cet4-2023-06-3.md')") 第3套
         Card(title="CET6" style="width: 300px;")
           div(class="flex flex-col gap-4")
             Card(title="2023年12月")
               div(class="flex justify-between")
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-1.md')") 第1套
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-2.md')") 第2套
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-3.md')") 第3套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-1.md')") 第1套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-2.md')") 第2套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.12/cet6-2023-12-3.md')") 第3套
             Card(title="2023年06月")
               div(class="flex justify-between")
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-1.md')") 第1套
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-2.md')") 第2套
-                a(@click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-3.md')") 第3套
-  Spin(v-else :spinning="loading")
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-1.md')") 第1套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-2.md')") 第2套
+                a(class="!text-[#8080ff]" @click="fetchExamUrl('/exam/cet46/CET6/2023.06/cet6-2023-06-3.md')") 第3套
+
+  Spin(v-show="fileOpened" :spinning="loading")
     div(class="markdown-body p-6" v-html="markHtml")
 </template>
 
 <script setup lang="ts">
 import { FileMarkdownOutlined } from "@ant-design/icons-vue";
-import { Card, Spin, UploadDragger } from "ant-design-vue";
+import { Card, Spin, UploadDragger, message } from "ant-design-vue";
 import darkStyle from "github-markdown-css/github-markdown-dark.css?raw";
 import lightStyle from "github-markdown-css/github-markdown-light.css?raw";
 import { parse } from "marked";
@@ -103,7 +107,7 @@ const markHtml = ref("");
 const loading = ref(false);
 
 const beforeUpload = (file: File) => {
-  renderMdFile(file);
+  renderFile(file);
   return false;
 };
 
@@ -121,7 +125,7 @@ const readAsText = async (file: File) => {
   });
 };
 
-const renderMdFile = async (file: File) => {
+const renderFile = async (file: File) => {
   loading.value = true;
   try {
     const content = await readAsText(file);
@@ -134,21 +138,18 @@ const fetchExamUrl = async (mdUrl: string) => {
   const { origin, pathname } = location;
   // 增加历史记录
   history.pushState({}, "", origin + pathname + "?file=" + mdUrl);
-  // const fullUrl = queryString.stringifyUrl({
-  //   url: origin + pathname,
-  //   query: { file: mdUrl },
-  // });
-  // history.pushState({}, "", fullUrl);
-  renderMdUrl(mdUrl);
+  renderUrl(mdUrl);
 };
 
-const renderMdUrl = async (url: string) => {
+const renderUrl = async (url: string) => {
   loading.value = true;
   try {
     const resp = await fetch(url);
     const text = await resp.text();
     renderMd(text);
-  } catch (error) {}
+  } catch (error) {
+    message.error("文件打开失败");
+  }
   loading.value = false;
 };
 
@@ -161,7 +162,7 @@ const parseQuery = () => {
   const parse = queryString.parseUrl(location.href);
   if (parse.query.file) {
     fileOpened.value = true;
-    renderMdUrl(parse.query.file as string);
+    renderUrl(parse.query.file as string);
   } else {
     fileOpened.value = false;
     markHtml.value = "";

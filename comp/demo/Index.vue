@@ -65,6 +65,7 @@ Carousel(
         height: 100%;
         display: block;
         filter: grayscale(100%);
+        cursor: pointer;
       }
       &.slick-active {
         img {

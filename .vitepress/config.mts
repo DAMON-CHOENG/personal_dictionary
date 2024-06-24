@@ -80,22 +80,41 @@ export default defineConfig({
       { text: "教程", link: "/Tutorial/", activeMatch: "/Tutorial/" },
       { text: "更新", link: "/UpdateLog/", activeMatch: "/UpdateLog/" },
       { text: "FAQ", link: "/FAQ" },
-      { text: "英文", link: "/EnglishOnline" },
       {
-        text: "文件",
+        text: "英语",
         items: [
           {
-            text: "Markdown",
+            text: "四六级真题",
             target: "_blank",
             link: "/preview/Markdown",
           },
           {
-            text: "PDF",
+            text: "英语在线网站",
             target: "_blank",
-            link: "https://mozilla.github.io/pdf.js/web/viewer.html?file=https://mingchang.wang/exapmle.pdf",
+            link: "/EnglishOnline",
+          },
+        ],
+      },
+      {
+        text: "文件",
+        items: [
+          {
+            text: ".md",
+            target: "_blank",
+            link: "/preview/Markdown",
           },
           {
-            text: "ePub",
+            text: ".docx",
+            target: "_blank",
+            link: "/preview/Docx",
+          },
+          {
+            text: ".pdf",
+            target: "_blank",
+            link: "https://mozilla.github.io/pdf.js/web/viewer.html?file=https://mingchang.wang/example.pdf",
+          },
+          {
+            text: ".ePub",
             target: "_blank",
             link: "https://app.flowoss.com/",
           },
@@ -136,7 +155,8 @@ export default defineConfig({
         {
           text: "更新日志",
           items: [
-            { text: "v0.8", link: "/UpdateLog/" },
+            { text: "v0.9", link: "/UpdateLog/" },
+            { text: "v0.8", link: "/UpdateLog/0.8" },
             { text: "v0.7", link: "/UpdateLog/0.7" },
             { text: "v0.6", link: "/UpdateLog/0.6" },
             { text: "v0.5", link: "/UpdateLog/0.5" },

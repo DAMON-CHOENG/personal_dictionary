@@ -2,7 +2,7 @@
 
 ## ollama 本地大模型 跨域问题 {#ollama-cors}
 
-设置 CORS 环境变量: **OLLAMA_ORIGINS** ，来自[Medium文章](https://medium.com/dcoderai/how-to-handle-cors-settings-in-ollama-a-comprehensive-guide-ee2a5a1beef0)。
+设置 CORS 环境变量: **OLLAMA_ORIGINS** ，来自[Medium 文章](https://medium.com/dcoderai/how-to-handle-cors-settings-in-ollama-a-comprehensive-guide-ee2a5a1beef0)。
 
 - **macOS**:
 
@@ -14,17 +14,21 @@
 launchctl setenv OLLAMA_ORIGINS "*"
 ```
 
-设置所需的环境变量后，重新启动 OLLAMA 应用程序以应用更改。
+设置所需的环境变量后，**重新启动 OLLAMA** 应用程序以应用更改。
+
+```shell
+brew services restart ollama
+```
 
 - **Windows**:
 
-在 Windows 上，ollama 使用为用户或系统设置的环境变量：
+在 Windows 上，ollama 使用为用户或系统设置的**环境变量**：
 
 通过从任务栏退出应用程序来确保 ollama 没有运行。
 
 打开控制面板并导航至“编辑系统环境变量”。
 
-选择编辑或创建名为 OLLAMA_ORIGINS 的新变量。允许所有域：
+选择编辑或创建名为 **OLLAMA_ORIGINS** 的新变量。允许所有域：
 
 ```
 OLLAMA_ORIGINS=*
@@ -32,7 +36,7 @@ OLLAMA_ORIGINS=*
 
 - **Linux**:
 
-对于将 ollama 作为 systemd 服务运行的 Linux 用户， systemctl 命令用于设置环境变量：
+对于将 ollama 作为 systemd 服务运行的 Linux 用户， **systemctl** 命令用于设置环境变量：
 
 使用 systemctl edit ollama.service 在编辑器中打开服务文件。
 
@@ -47,7 +51,7 @@ systemctl edit ollama.service
 Environment="OLLAMA_ORIGINS=*"
 ```
 
-保存更改，然后重新加载 systemd 并使用以下命令重新启动 ollama：
+保存更改，然后重新加载 systemd 并使用以下命令**重新启动 ollama**：
 
 ```shell
 systemctl daemon-reload

@@ -2,6 +2,7 @@
 page: page
 aside: false
 layout: false
+title: Markdown
 ---
 
 <ClientOnly>

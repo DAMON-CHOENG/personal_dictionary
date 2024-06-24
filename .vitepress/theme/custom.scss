@@ -249,3 +249,7 @@ main.main {
 .medium-zoom-image {
   z-index: 31;
 }
+
+.ant-message {
+  transform: unset !important;
+}

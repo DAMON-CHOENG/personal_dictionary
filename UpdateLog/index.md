@@ -1,31 +1,25 @@
-# v0.8
+# v0.9
 
-## 0.8.0
+## 0.9.0
 
-### 取词、取句
+1. **恢复「数据同步」服务**
 
-- 提升准确性 🏅
+2. **「翻译」**: 增加**AI 直译**功能，以「**单词**」或「**短语**」为单位进行翻译；同时，增加**切换**功能
+   ![侧边栏](../screenshot/update/0.9.0-phrase.png#max-width-720px){data-zoomable}
 
-### AI 语法分析
+3. **「文件格式」**: 增加支持 **.md** 、**.docx** 格式
+   ![侧边栏](../screenshot/update/0.9.0-popup.png#max-width-250px){data-zoomable}
 
-- 增加 **DeepSeek** AI 接口，与 **Kimi** 一并**推荐**
-  ![DeepSeek](../screenshot/update/0.8.0-deep-seek.png#max-width-600px){data-zoomable}
+4. **「生词」侧边栏**: 完善著名的在线「英英词典」网站，满足不同需求
+   ![侧边栏](../screenshot/update/0.9.0-sidebar.png#max-width-360px){data-zoomable}
 
-- 免费 AI： 增加**百度**，提供阿里、百度 2 种免费服务
+5. 增加对 **安卓 Edge Canary** 版本支持 [教程](/Tutorial/Android)
 
-### 侧边栏
-
-- 增加**英文版在线词典**： **Collins(柯林斯)**、**Cambridge(剑桥)**、**Longman(朗文)**
-  ![侧边栏](../screenshot/update/0.8.0-online-english-dict.png#max-width-360px){data-zoomable}
-
-### 其他
-
-- 增加**翻译发音**的配置项 ([**@警察叔叔就是这个人**](https://gitee.com/wamich/personal-vocabulary/issues/I9NBF7))
-  ![侧边栏](../screenshot/update/0.8.0-translation-switch.png#max-width-250px){data-zoomable}
+6. 增加 **markdown 版** 《四六级 真题》 [预览](/preview/Markdown)
 
 <style module>
-img[src*="#max-width-600px"] {
-  max-width: 600px;
+img[src*="#max-width-720px"] {
+  max-width: 720px;
 }
 img[src*="#max-width-360px"] {
   max-width: 360px;
