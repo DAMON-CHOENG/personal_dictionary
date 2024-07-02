@@ -1,5 +1,9 @@
 # iOS
 
+## 更新
+
+新版仍在备案中...
+
 ## 安装
 
 - 打开 [个人词库 in App Store](https://apps.apple.com/cn/app/id6475354792)
