@@ -10,6 +10,10 @@
 
 2. Edge [扩展安装教程 (跳转 B 站)](https://www.bilibili.com/read/cv33566836/)。
 
+3. 打开开发者选项：
+
+4. 复制 扩展 ID: **egcempkdcpieaobaboopdpfkehceccbd**
+
 待完善
 
 > 感谢 [@Qin-Dong](https://gitee.com/Qin-Dong)

@@ -84,6 +84,11 @@ export default defineConfig({
         text: "英语",
         items: [
           {
+            text: "旋元佑进阶文法",
+            target: "_blank",
+            link: "https://grammar.codeyu.com/",
+          },
+          {
             text: "四六级真题",
             target: "_blank",
             link: "/preview/Markdown",

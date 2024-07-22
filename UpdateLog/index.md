@@ -1,5 +1,31 @@
 # v0.9
 
+## 0.9.2
+
+1. popup 弹窗页：
+
+   - 增加「连词标记」开启关闭开关 @Zrainsign
+   - 增加手动「朗读」（复读）功能 @321X
+   - 优化快捷键展示  
+     ![popup](../screenshot/update/0.9.2-popup.png#max-width-250px){data-zoomable}
+
+2. 设置与同步页:
+
+   - 增加「生词表」，删除「个人词库」
+   - 优化「生词语境」展示信息，增加「列表」展示 @wll
+   - 优化「生词语境」导出排版 @wll
+     ![生词语境](../screenshot/update/0.9.2-word-context.png#max-width-720px){data-zoomable}
+   - 优化「语法分析」展示信息  
+     ![语法分析](../screenshot/update/0.9.2-syntax-analysis.png#max-width-720px){data-zoomable}
+
+3. 修复:
+
+   - 全局高亮策略下，pdf 部分页面无法高亮的问题 @Turing-W
+   - 移动端切换高亮按钮，自动加入或移除高亮规则
+
+4. iOS 禁用功能：右滑语法、AI 直译（**等待 Safari bug 修复**）  
+   M 系列芯片的 Mac Safari 正常
+
 ## 0.9.1
 
 1. **翻译**：
