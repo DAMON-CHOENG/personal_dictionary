@@ -1,11 +1,32 @@
 # v0.9
 
+## 0.9.3
+
+1. 增加: 「直译」快捷键 Z @wx:Z
+
+   - Z 键，AI 直译
+   - S 键，机器翻译
+
+   ![popup](../screenshot/update/0.9.3-Z.png#max-width-250px){data-zoomable}
+
+2. 「生词语境」
+
+   - 「生词语境」导出功能取消登录限制 @wx:Z
+
+     ![生词语境](../screenshot/update/0.9.3-word-context.png#max-width-720px){data-zoomable}
+
+   - 「生词语境」优化导出排版 @Turing-W
+
+     ![生词语境](../screenshot/update/0.9.3-word-context-export.png#max-width-720px){data-zoomable}
+
+3. 修复: 「高亮样式」在导航过程中可能失效的问题
+
 ## 0.9.2
 
 1. popup 弹窗页：
 
    - 增加「连词标记」开启关闭开关 @Zrainsign
-   - 增加手动「朗读」（复读）功能 @321X
+   - 增加手动「朗读」（复读）功能 @wx:321X
    - 优化快捷键展示  
      ![popup](../screenshot/update/0.9.2-popup.png#max-width-250px){data-zoomable}
 

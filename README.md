@@ -49,18 +49,22 @@
 
 ![快捷键](./public/keyboard.png)
 
-### 查词
+### 查词 & 高亮生词
 
 ![查词](./comp/demo/assets/查词.jpg)
 
-### 翻译+朗读
+### AI 翻译（按词、短语）
 
-![翻译+朗读](./comp/demo/assets/翻译+朗读.jpg)
+![AI翻译](./comp/demo/assets/朗读+AI直译.jpg)
 
-### 词法
+### 机器翻译
+
+![机器翻译](./comp/demo/assets/朗读+机器翻译.jpg)
+
+### NLP 词法依赖
 
 ![词法](./comp/demo/assets/词法.jpg)
 
-### 语法
+### AI 语法分析
 
 ![语法](./comp/demo/assets/语法.jpg)

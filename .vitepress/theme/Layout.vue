@@ -9,7 +9,7 @@
 </template>
 
 <script setup lang="ts">
-import {SoundFilled} from '@ant-design/icons-vue'
+import { SoundFilled } from "@ant-design/icons-vue";
 import { useData } from "vitepress";
 const { page, frontmatter } = useData();
 </script>
