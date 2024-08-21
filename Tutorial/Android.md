@@ -4,9 +4,10 @@
 
 安装扩展的前提：
 
-1. 下载 [Edge Canary 版](https://microsoft-edge-canary.en.uptodown.com/android)，正式版不行。
+1. 下载 [Edge Canary 版](https://microsoft-edge-canary.en.uptodown.com/android)，正式版不行，**需要科学上网**。
 
-   > 百度云网盘下载链接: https://pan.baidu.com/s/11ulAKiHY07kMR102iaSJ9g?pwd=cccc 提取码: cccc
+   > 百度网盘: https://pan.baidu.com/s/1xkQW0_nq8MGNBePdrK60Sw?pwd=cccc  
+   > 提取码: cccc
 
 2. Edge [扩展安装教程 (跳转 B 站)](https://www.bilibili.com/read/cv33566836/)。
 
@@ -35,7 +36,7 @@
 
 - **手动安装**：
 
-  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.10.0.1.zip)，适用于 Chrome、Edge、Kiwi
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.10.1.zip)，适用于 Chrome、Edge、Kiwi
 
   2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
 

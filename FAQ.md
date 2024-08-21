@@ -1,5 +1,44 @@
 # 常见问题
 
+## Anki
+
+### 下载
+
+官网：<https://apps.ankiweb.net/> 。 官网首页**最下面**有不同平台的**下载链接**。
+
+**安卓版：非谷歌商店安装方法**：
+
+- **Github**: <https://github.com/ankidroid/Anki-Android/releases/tag/v2.18.4>  
+  建议选择: **AnkiDroid-2.18.4-arm64-v8a.apk**
+
+- **uptodown**: <https://ankidroid.en.uptodown.com/android>
+
+- **百度网盘**: <https://pan.baidu.com/s/1f3IVgbkjQnF-ZC41exzrzg?pwd=cccc>
+
+### AnkiConnect 端口占用
+
+- 安装完 AnkiConnect 插件后，需要重启 Anki。
+
+- 修改默认端口 8765:
+
+![微型菜单](./screenshot/faq/anki-connect-change-port.jpg#max-width-720px){data-zoomable}
+
+### 移动端同步
+
+数据流传过程:
+
+|               |     |               | 操作                             |
+| :------------ | :-- | :------------ | :------------------------------- |
+| 个人词库      | ->  | 电脑端 Anki   | **个人词库**: 点击 **同步 Anki** |
+| 电脑端 Anki   | ->  | Anki Web 云端 | **电脑端** Anki: 点击 **同步**   |
+| Anki Web 云端 | ->  | 移动端 Anki   | **移动端** Anki: 点击 **同步**   |
+
+文字说明:
+
+- **生词语境** 传入到电脑端 Anki 后，在电脑端 Anki 上需要**先点击同步**，数据才能同步到 Anki Web。
+
+- 然后，再在移动端 Anki，选择同步，才可以把 Anki Web 同步到移动端。
+
 ## ollama 本地大模型 跨域问题 {#ollama-cors}
 
 设置 CORS 环境变量: **OLLAMA_ORIGINS** ，来自[Medium 文章](https://medium.com/dcoderai/how-to-handle-cors-settings-in-ollama-a-comprehensive-guide-ee2a5a1beef0)。

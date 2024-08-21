@@ -43,8 +43,8 @@ const zhSearchLocales: DefaultTheme.LocalSearchOptions["locales"] = {
 export default defineConfig({
   lang: "zh-Hans",
   title: "个人词库",
-  titleTemplate: "高亮/朗读/翻译/词法/语法",
-  description: "一款辅助英文阅读的浏览器插件",
+  titleTemplate: "高亮/朗读/翻译/直译/语法/Anki",
+  description: "生词高亮、实时朗读、翻译|直译、词法依赖、语法分析、Anki制卡",
 
   lastUpdated: true,
   cleanUrls: true,
