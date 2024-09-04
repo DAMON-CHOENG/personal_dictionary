@@ -12,12 +12,11 @@ div(style="max-width: 900px; margin: auto;")
         :disabled="loading"
       )
         div(class="flex justify-center items-center gap-2")
-          p(class="ant-upload-drag-icon !mb-0")
+          p(class="ant-upload-drag-icon !mb-0 !leading-6")
             FileWordOutlined
           div
-            p(class="ant-upload-text font-bold") 打开 docx 文件
-            p(class="ant-upload-hint")
-              | 点击或拖拽文件至此区域即可
+            p(class="ant-upload-text font-bold !leading-6") 打开 docx 文件
+            p(class="ant-upload-hint !m-0 !leading-6") 点击或拖拽文件至此区域即可
 
   Spin(v-show="fileOpened" :spinning="loading")
     div(ref="docxContainer")
@@ -55,7 +54,7 @@ const renderDocx = async (blob: Blob) => {
     await renderAsync(blob, docxContainer.value, undefined, {
       ...defaultOptions,
       // ignoreWidth: true,
-      // inWrapper: false,
+      inWrapper: false,
       // debug: true,
       // experimental: true,
     });
@@ -92,12 +91,20 @@ onUnmounted(() => {
 </script>
 
 <style scoped lang="scss">
-:deep(.docx-wrapper) {
-  // padding: 0 !important;
+// :deep(.docx-wrapper) {
+//   // padding: 0 !important;
 
-  section.docx {
-    // margin: auto;
-    // padding: 36pt 45pt !important;
-  }
+//   section.docx {
+//     // margin: auto;
+//     // padding: 36pt 45pt !important;
+//   }
+// }
+
+:deep(section.docx) {
+  margin-top: 16px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  // width: unset !important;
+  width: 100% !important;
+  border-radius: 6px;
 }
 </style>

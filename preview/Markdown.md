@@ -1,7 +1,6 @@
 ---
-page: page
+layout: page
 aside: false
-layout: false
 title: Markdown
 ---
 

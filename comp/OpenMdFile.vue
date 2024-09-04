@@ -1,5 +1,5 @@
 <template lang="pug">
-div(style="max-width: 900px; margin: auto;")
+div(class="md-container")
   div(class="pt-4")
     UploadDragger(
         class="shadow"
@@ -12,12 +12,11 @@ div(style="max-width: 900px; margin: auto;")
         :disabled="loading"
       )
         div(class="flex justify-center items-center gap-2")
-          p(class="ant-upload-drag-icon !mb-0")
+          p(class="ant-upload-drag-icon !mb-0 !leading-6")
             FileMarkdownOutlined
           div
-            p(class="ant-upload-text font-bold") 打开 md 文件
-            p(class="ant-upload-hint")
-              | 点击或拖拽文件至此区域即可
+            p(class="ant-upload-text font-bold !leading-6") 打开 md 文件
+            p(class="ant-upload-hint !m-0 !leading-6") 点击或拖拽文件至此区域即可
 
     Card(v-if="!fileOpened" title="四六级真题" class="shadow mt-4" style="background-color: rgba(0, 0, 0, 0.01);")
       template(#extra)
@@ -57,7 +56,7 @@ import { FileMarkdownOutlined } from "@ant-design/icons-vue";
 import { Card, Spin, UploadDragger, message } from "ant-design-vue";
 import darkStyle from "github-markdown-css/github-markdown-dark.css?raw";
 import lightStyle from "github-markdown-css/github-markdown-light.css?raw";
-import { parse } from "marked";
+import markdownit from "markdown-it";
 import { useData } from "vitepress";
 import { onMounted, onUnmounted, ref, watchEffect } from "vue";
 import queryString from "query-string";
@@ -65,14 +64,14 @@ import queryString from "query-string";
 const { isDark } = useData();
 
 // 动态加载 CSS 文件的函数
-function loadMdStyle(href: string) {
+function loadMdStyle(styleRaw: string) {
   let style = document.querySelector("style[github-markdown-css]");
   if (!style) {
     style = document.createElement("style");
     style.setAttribute("github-markdown-css", "true");
     document.head.appendChild(style);
   }
-  style.textContent = href;
+  style.textContent = styleRaw;
 }
 
 watchEffect(() => {
@@ -154,7 +153,13 @@ const renderUrl = async (url: string) => {
 };
 
 const renderMd = (text: string) => {
-  markHtml.value = parse(text || "") as string;
+  const md = markdownit({
+    html: true,
+    // linkify: true,
+    typographer: true,
+    quotes: "“”‘’",
+  });
+  markHtml.value = md.render(text || "") as string;
   fileOpened.value = true;
 };
 
@@ -178,6 +183,11 @@ onUnmounted(() => {
 </script>
 
 <style scoped lang="scss">
+.md-container {
+  max-width: 900px;
+  margin: auto;
+}
+
 :deep(th:empty) {
   display: none;
 }

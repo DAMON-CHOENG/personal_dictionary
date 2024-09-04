@@ -1,11 +1,31 @@
 # v0.10
 
+## 0.10.2
+
+1. **生词语境**: 一个生词支持 **5 条语境**，取消卡片模式 @wx:EthanLi
+   ![多条语境](../screenshot/update/0.10.2-word-context.jpg#max-width-720px){data-zoomable}
+
+2. **冲突兼容模式**：当其他插件、网页与本插件**冲突**时，可以自定义**禁止高亮区域** [@xerafeal](https://gitee.com/wamich/personal-vocabulary/issues/IANAVR)
+   ![兼容模式](../screenshot/update/0.10.2-forbidden-rule.jpg#max-width-720px){data-zoomable}
+
+3. **Anki 同步**: 设定插件同步范围，允许用户自定义“模版”和“字段”，可以只新增不删除 anki 卡片 @wx:EthanLi
+   ![Anki](../screenshot/update/0.10.2-anki.jpg#max-width-540px){data-zoomable}
+
+4. **查词界面**: 关联词汇栏中的单词展示所属等级；当单词非等级时，不显示降低干扰 @wx:Z
+   ![查词](../screenshot/update/0.10.2-word-def.jpg#max-width-290px)
+
 ## 0.10.1
 
 1. 区分**高低等级**词汇，搭配**不同高亮颜色** [@babelfish](https://gitee.com/wamich/personal-vocabulary/issues/IAKP7U)
-   ![不同高亮颜色](../screenshot/update/0.10.1-multi-grade-highlight.jpg#max-width-290px)
 
-2. 优化 Anki 卡片模版展示效果 [@未央](https://gitee.com/wamich/personal-vocabulary/issues/I95AGY#note_30633043_link)
+颜色区分的目的是：
+
+- **低** 等级的生词， **应该务必掌握**；
+- **高** 等级的生词， **可以暂时不用掌握**。
+
+  ![不同高亮颜色](../screenshot/update/0.10.1-multi-grade-highlight.jpg#max-width-290px)
+
+1. 优化 Anki 卡片模版展示效果 [@未央](https://gitee.com/wamich/personal-vocabulary/issues/I95AGY#note_30633043_link)
 
    > 卡片切换时，元素相对位置同时保持固定。
 
@@ -14,7 +34,7 @@
    - 卡片**背面**
      ![Anki](../screenshot/update/0.10.1-anki-card-back.jpg#max-width-540px){data-zoomable}
 
-3. 卡片**自定义播放语音**选项
+2. 卡片**自定义播放语音**选项
    ![Anki](../screenshot/update/0.10.1-anki-voice-config.jpg#max-width-290px)
 
 ## 0.10.0

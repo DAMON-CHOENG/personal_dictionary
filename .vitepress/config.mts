@@ -114,14 +114,15 @@ export default defineConfig({
             link: "/preview/Docx",
           },
           {
-            text: ".pdf",
-            target: "_blank",
-            link: "https://mozilla.github.io/pdf.js/web/viewer.html?file=https://mingchang.wang/example.pdf",
-          },
-          {
             text: ".ePub",
             target: "_blank",
             link: "https://app.flowoss.com/",
+            // link: "/preview/ePub",
+          },
+          {
+            text: ".pdf",
+            target: "_blank",
+            link: "https://mozilla.github.io/pdf.js/web/viewer.html?file=https://mingchang.wang/example.pdf",
           },
         ],
       },
@@ -181,8 +182,7 @@ export default defineConfig({
     ],
 
     footer: {
-      // message: "",
-      copyright: "Copyright © 2023-Present | 沪 ICP 备 2023021618 号 ",
+      copyright: `Copyright © 2023-${new Date().getFullYear()} | <a href="https://beian.miit.gov.cn/" target="_blank">沪ICP备 2023021618 号</a>`,
     },
 
     lastUpdatedText: "最后更新",
