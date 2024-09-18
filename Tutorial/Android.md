@@ -4,16 +4,20 @@
 
 安装扩展的前提：
 
-1. 下载 [Edge Canary 版](https://microsoft-edge-canary.en.uptodown.com/android)，正式版不行，**需要科学上网**。
+1. 下载 **Edge Canary** 版（注意：正式版、Beta 版、Dev 版 均不行）。
 
-   > 百度网盘: https://pan.baidu.com/s/1xkQW0_nq8MGNBePdrK60Sw?pwd=cccc  
-   > 提取码: cccc
+   - 百度网盘：[microsoft-edge-canary-129-0-2765-0.apk](https://pan.baidu.com/s/12Z5oPWrgvd0p9LjYi29Wrg?pwd=cccc)
+
+     > Edge 版本**经过测试**，可以保证插件的可用性
+
+   - 在线下载：[Edge Canary 最新版](https://microsoft-edge-canary.en.uptodown.com/android)，**需要科学上网**
+     > Edge 版本**更新频繁**，**不能保证插件的稳定性**，<b style="color: red;">当前最新 130 版本会崩溃</b> 🤢
 
 2. Edge [扩展安装教程 (跳转 B 站)](https://www.bilibili.com/read/cv33566836/)。
 
-3. 打开开发者选项：
+3. 打开 **开发人员选项** > **Extension install by id**
 
-4. 复制 扩展 ID: **egcempkdcpieaobaboopdpfkehceccbd**
+4. 复制粘贴 扩展 ID: **egcempkdcpieaobaboopdpfkehceccbd**
 
 待完善
 
@@ -36,7 +40,7 @@
 
 - **手动安装**：
 
-  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.10.2.zip)，适用于 Chrome、Edge、Kiwi
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.10.3.zip)，适用于 Chrome、Edge、Kiwi
 
   2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
 
