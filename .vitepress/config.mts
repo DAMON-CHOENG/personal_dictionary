@@ -98,6 +98,16 @@ export default defineConfig({
             target: "_blank",
             link: "/EnglishOnline",
           },
+          {
+            text: "《神奇树屋》分享",
+            target: "_blank",
+            link: "https://gitee.com/wamich/personal-vocabulary/issues/IANRF5",
+          },
+          {
+            text: "《生活大爆炸》分享",
+            target: "_blank",
+            link: "https://gitee.com/wamich/personal-vocabulary/issues/IAMA9D",
+          },
         ],
       },
       {
