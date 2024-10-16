@@ -1,61 +1,35 @@
-# v0.10
+# v0.11
 
-## 0.10.3
+## 0.11.0
 
-### bug 修复
+### 更新
 
-1. 高低等级的高亮颜色不能对应 bug。 感谢 **@wx:hongliang**
-2. Win 下 「生词一览」样式 bug。 感谢 **@DanceOfSuigetsu**
+1. **生词语境**，增加**等级过滤** [@ZXK325](@https://gitee.com/wamich/personal-vocabulary/issues/IAV04B)
+2. **生词语境**，增加展示单词原形（Anki 同步后同样支持展示原形）
 
-## 0.10.2
+   ![生词语境](../screenshot/update/0.11.0/0.11.0-wordcontext.jpg#max-width-720px){data-zoomable}
 
-1. **生词语境**: 一个生词支持 **5 条语境**，取消卡片模式 @wx:EthanLi
-   ![多条语境](../screenshot/update/0.10.2-word-context.jpg#max-width-720px){data-zoomable}
+3. **兼容规则**，增加**编辑**功能
 
-2. **冲突兼容模式**：当其他插件、网页与本插件**冲突**时，可以自定义**禁止高亮区域** [@xerafeal](https://gitee.com/wamich/personal-vocabulary/issues/IANAVR)
-   ![兼容模式](../screenshot/update/0.10.2-forbidden-rule.jpg#max-width-720px){data-zoomable}
+   ![兼容规则](../screenshot/update/0.11.0/0.11.0-forbiddenrule-edit.jpg#max-width-720px){data-zoomable}
 
-3. **Anki 同步**: 设定插件同步范围，允许用户自定义“模版”和“字段”，可以只新增不删除 anki 卡片 @wx:EthanLi
-   ![Anki](../screenshot/update/0.10.2-anki.jpg#max-width-540px){data-zoomable}
+4. **兼容规则**，指定的元素，从禁止功能，改变为只禁止高亮，但可以使用功能键
 
-4. **查词界面**: 关联词汇栏中的单词展示所属等级；当单词非等级时，不显示降低干扰 @wx:Z
-   ![查词](../screenshot/update/0.10.2-word-def.jpg#max-width-290px)
+   ![兼容规则](../screenshot/update/0.11.0/0.11.0-forbiddenrule-show.jpg#max-width-540px){data-zoomable}
 
-## 0.10.1
+5. 如修改默认开启**快捷键**，在 popup 弹出页面，则提示为修改后的快捷键 [@liyuewen](https://gitee.com/wamich/personal-vocabulary/issues/IAUUFP)
 
-1. 区分**高低等级**词汇，搭配**不同高亮颜色** [@babelfish](https://gitee.com/wamich/personal-vocabulary/issues/IAKP7U)
+   ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-edit.jpg#max-width-720px){data-zoomable}
+   ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-show.jpg#max-width-290px){data-zoomable}
 
-颜色区分的目的是：
+6. 元素（如视频）**全屏时，自动隐藏**页面生词一览等按钮 [@我大哥](@https://gitee.com/wamich/personal-vocabulary/issues/IAU9T7)
 
-- **低** 等级的生词， **应该务必掌握**；
-- **高** 等级的生词， **可以暂时不用掌握**。
+### 修复 bug
 
-  ![不同高亮颜色](../screenshot/update/0.10.1-multi-grade-highlight.jpg#max-width-290px)
-
-1. 优化 Anki 卡片模版展示效果 [@未央](https://gitee.com/wamich/personal-vocabulary/issues/I95AGY#note_30633043_link)
-
-   > 卡片切换时，元素相对位置同时保持固定。
-
-   - 卡片**正面**: (单词、语境)
-     ![Anki](../screenshot/update/0.10.1-anki-card-front.jpg#max-width-540px){data-zoomable}
-   - 卡片**背面**
-     ![Anki](../screenshot/update/0.10.1-anki-card-back.jpg#max-width-540px){data-zoomable}
-
-2. 卡片**自定义播放语音**选项
-   ![Anki](../screenshot/update/0.10.1-anki-voice-config.jpg#max-width-290px)
-
-## 0.10.0
-
-1. 增加 「Anki 同步」功能，目前支持「生词语境」同步； [@Sebastian233 @未央](https://gitee.com/wamich/personal-vocabulary/issues/I95AGY)
-
-   ![Anki](../screenshot/update/0.10.0-anki.jpg#max-width-540px){data-zoomable}
-
-2. 增加英文网站「自动高亮」设置，配合「白黑名单」更方便；
-   ![popup](../screenshot/update/0.10.0-white-black.jpg#max-width-290px)
-
-3. 调整 「popup 弹窗页」 排版；(上图)
-
-4. 优化不同平台字体差异。 [@stormonline](https://gitee.com/wamich/personal-vocabulary/issues/IAJ3ZM)
+1. 新版浏览器插件无法开启 @wx:波波童（Bob） @wx:一路向南
+2. 输入区域可能造成冲突 @wx:Z @mail:Sanchez Evans
+3. 生词语境，存在 5 条记录时，新增记录只会更新第 5 条 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX5TF)
+4. 删除语境时，同步删除生词记录 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX6N5)
 
 <style module>
 img[src*="#max-width-720px"] {
@@ -63,6 +37,9 @@ img[src*="#max-width-720px"] {
 }
 img[src*="#max-width-540px"] {
   max-width: 540px;
+}
+img[src*="#max-width-360px"] {
+  max-width: 360px;
 }
 img[src*="#max-width-290px"] {
   max-width: 290px;
