@@ -4,7 +4,7 @@
 
 ### 更新
 
-1. **生词语境**，增加**等级过滤** [@ZXK325](@https://gitee.com/wamich/personal-vocabulary/issues/IAV04B)
+1. **生词语境**，增加**等级过滤** [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAV04B)
 2. **生词语境**，增加展示单词原形（Anki 同步后同样支持展示原形）
 
    ![生词语境](../screenshot/update/0.11.0/0.11.0-wordcontext.jpg#max-width-720px){data-zoomable}
@@ -22,7 +22,7 @@
    ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-edit.jpg#max-width-720px){data-zoomable}
    ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-show.jpg#max-width-290px){data-zoomable}
 
-6. 元素（如视频）**全屏时，自动隐藏**页面生词一览等按钮 [@我大哥](@https://gitee.com/wamich/personal-vocabulary/issues/IAU9T7)
+6. 元素（如视频）**全屏时，自动隐藏**页面生词一览等按钮 [@我大哥](https://gitee.com/wamich/personal-vocabulary/issues/IAU9T7)
 
 ### 修复 bug
 

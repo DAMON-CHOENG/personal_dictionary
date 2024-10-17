@@ -1,5 +1,21 @@
 # 常见问题
 
+## 兼容规则
+
+**情景：**
+
+> 访问 chatGPT 网站，插件处于开启状态，在问答流式响应过程中，插件实时高亮正在进行的回答。
+> 由于 GPT 与插件同时进行操作页面的文档结构，可能导致 GPT 认为功能出错，从而弹出崩溃页面。  
+> 在这种情形下，可以为 chatGPT 网页 **自定义兼容区，禁止插件高亮，同时不影响插件功能**。
+
+### 如何获取 CSS 选择器 ？
+
+- > ![兼容区的css选择器1](./screenshot/faq/forbiddenrule-edit-modol.jpg#max-width-320px){data-zoomable}
+
+- > ![兼容区的css选择器1](./screenshot/faq/forbiddenrule-cssselector-1.jpg#max-width-720px){data-zoomable}
+
+- > ![兼容区的css选择器2](./screenshot/faq/forbiddenrule-cssselector-2.jpg#max-width-720px){data-zoomable}
+
 ## Anki
 
 ### 下载
@@ -97,10 +113,6 @@ systemctl daemon-reload
 systemctl restart ollama
 ```
 
-## 「安卓」 选用 Kiwi 浏览器
-
-Chrome、Edge 在安卓平台上均不支持插件，**Kiwi** 与 Chrome 同源，支持安装插件。
-
 ## Win 缺失内置 TTS
 
 <WinMissTTS />
@@ -112,13 +124,6 @@ Chrome、Edge 在安卓平台上均不支持插件，**Kiwi** 与 Chrome 同源�
 - Edge 设置 -> 外观 -> 选择文本时的微型菜单 -> **关闭「选择文本时显示迷你菜单」**
 
   ![微型菜单](./screenshot/win-mini-menu.jpg#max-width-720px){data-zoomable}
-
-## 单词等级（内）说明
-
-查词的时候面板右上角显示的“（内）”是什么意思？
-
-- 未被等级词库收录，但和等级词库中的单词存在关联关系（如词根或曲折变形关系）
-- 推测为常用单词，故存储在浏览器插件内部，不经过服务端查询
 
 ## 普通文本如何使用
 
