@@ -26,7 +26,7 @@ hero:
       text: Safari(iOS)
       link: https://apps.apple.com/cn/app/id6475354792
     - theme: btn-kiwi
-      text: Kiwi(安卓)
+      text: Edge/Kiwi(安卓)
       link: ./Tutorial/Android
 
 features:

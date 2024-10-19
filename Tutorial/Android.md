@@ -6,12 +6,13 @@
 
 1. 下载 **Edge Canary** 版（注意：正式版、Beta 版、Dev 版 均不行）。
 
-   - 百度网盘：[microsoft-edge-canary-129-0-2765-0.apk](https://pan.baidu.com/s/12Z5oPWrgvd0p9LjYi29Wrg?pwd=cccc)
+   - 百度网盘：[microsoft-edge-canary-130-0-2846-0.apk](https://pan.baidu.com/s/1xBv8Jfycw8fK_n0Dt-vUtQ?pwd=cccc)
 
      > Edge 版本**经过测试**，可以保证插件的可用性
 
    - 在线下载：[Edge Canary 最新版](https://microsoft-edge-canary.en.uptodown.com/android)，**需要科学上网**
-     > Edge 版本**更新频繁**，**不能保证插件的稳定性**，<b style="color: red;">当前最新 130 版本会崩溃</b> 🤢
+
+     > Edge 版本**更新频繁**，**不一定能保证插件的稳定性**
 
 2. Edge [扩展安装教程 (跳转 B 站)](https://www.bilibili.com/read/cv33566836/)。
 

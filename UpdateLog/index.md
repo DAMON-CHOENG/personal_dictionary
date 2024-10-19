@@ -1,5 +1,14 @@
 # v0.11
 
+::: danger 升级
+Chrome、Edge 浏览器 <u>**v130 版本**</u>，插件需要更新至 <u>**v0.11 版本**</u>。
+:::
+
+| 应用商店 | 插件发布状态      |
+| -------- | ----------------- |
+| Edge     | <u>**审核中...**</u> |
+| Chrome   | 已上架，请更新    |
+
 ## 0.11.0
 
 ### 更新
@@ -11,11 +20,11 @@
 
 3. **兼容规则**，增加**编辑**功能
 
-   ![兼容规则](../screenshot/update/0.11.0/0.11.0-forbiddenrule-edit.jpg#max-width-720px){data-zoomable}
+   ![兼容规则](../screenshot/update/0.11.0/0.11.0-compatiblerule-edit.jpg#max-width-720px){data-zoomable}
 
 4. **兼容规则**，指定的元素，从禁止功能，改变为只禁止高亮，但可以使用功能键
 
-   ![兼容规则](../screenshot/update/0.11.0/0.11.0-forbiddenrule-show.jpg#max-width-540px){data-zoomable}
+   ![兼容规则](../screenshot/update/0.11.0/0.11.0-compatiblerule-show.jpg#max-width-540px){data-zoomable}
 
 5. 如修改默认开启**快捷键**，在 popup 弹出页面，则提示为修改后的快捷键 [@liyuewen](https://gitee.com/wamich/personal-vocabulary/issues/IAUUFP)
 
@@ -26,7 +35,7 @@
 
 ### 修复 bug
 
-1. 新版浏览器插件无法开启 @wx:波波童（Bob） @wx:一路向南
+1. Chrome、Edge 浏览器 v130 版本，插件无法开启 @wx:波波童（Bob） @wx:一路向南
 2. 输入区域可能造成冲突 @wx:Z @mail:Sanchez Evans
 3. 生词语境，存在 5 条记录时，新增记录只会更新第 5 条 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX5TF)
 4. 删除语境时，同步删除生词记录 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX6N5)

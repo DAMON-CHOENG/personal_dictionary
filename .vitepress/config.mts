@@ -153,7 +153,15 @@ export default defineConfig({
             { text: "Edge", link: "/Tutorial/Edge" },
             { text: "Chrome", link: "/Tutorial/Chrome" },
             { text: "Safari", link: "/Tutorial/Safari" },
-            { text: "使用教程", link: "/Tutorial/" },
+            {
+              text: "使用教程",
+              items: [
+                { text: "视频", link: "/Tutorial/" },
+                { text: "弹窗功能", link: "/Tutorial/Desktop/Setting" },
+                { text: "内容交互", link: "/Tutorial/Desktop/Show" },
+                { text: "设置功能", link: "/Tutorial/Desktop/Manage" },
+              ],
+            },
           ],
         },
         {

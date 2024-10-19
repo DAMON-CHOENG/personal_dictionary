@@ -1,24 +1,26 @@
 # 常见问题
 
-## 兼容规则
+## 兼容规则 {#compatibleRule}
 
-**情景：**
+::: tip 情景
+访问 chatGPT 网站，插件处于开启状态，在问答流式响应过程中，插件实时高亮正在进行的回答。
+由于 GPT 与插件同时进行操作页面的文档结构，可能导致 GPT 认为功能出错，从而弹出崩溃页面。  
+在这种情形下，可以为 chatGPT 网页 **自定义兼容区，禁止插件高亮，同时不影响插件功能**。
+:::
 
-> 访问 chatGPT 网站，插件处于开启状态，在问答流式响应过程中，插件实时高亮正在进行的回答。
-> 由于 GPT 与插件同时进行操作页面的文档结构，可能导致 GPT 认为功能出错，从而弹出崩溃页面。  
-> 在这种情形下，可以为 chatGPT 网页 **自定义兼容区，禁止插件高亮，同时不影响插件功能**。
+::: details 如何获取 CSS 选择器 ？
 
-### 如何获取 CSS 选择器 ？
+![兼容区的css选择器1](./screenshot/faq/compatiblerule-edit-modol.jpg#max-width-320px){data-zoomable}
 
-- > ![兼容区的css选择器1](./screenshot/faq/forbiddenrule-edit-modol.jpg#max-width-320px){data-zoomable}
+![兼容区的css选择器1](./screenshot/faq/compatiblerule-cssselector-1.jpg#max-width){data-zoomable}
 
-- > ![兼容区的css选择器1](./screenshot/faq/forbiddenrule-cssselector-1.jpg#max-width-720px){data-zoomable}
+![兼容区的css选择器2](./screenshot/faq/compatiblerule-cssselector-2.jpg#max-width){data-zoomable}
 
-- > ![兼容区的css选择器2](./screenshot/faq/forbiddenrule-cssselector-2.jpg#max-width-720px){data-zoomable}
+:::
 
 ## Anki
 
-### 下载
+::: tip 下载
 
 官网：<https://apps.ankiweb.net/> 。 官网首页**最下面**有不同平台的**下载链接**。
 
@@ -31,23 +33,25 @@
 
 - **百度网盘**: <https://pan.baidu.com/s/1f3IVgbkjQnF-ZC41exzrzg?pwd=cccc>
 
-### AnkiConnect 端口占用
+:::
+
+::: details AnkiConnect 端口占用
 
 - 安装完 AnkiConnect 插件后，需要重启 Anki。
 
 - 修改默认端口 8765:
 
-![微型菜单](./screenshot/faq/anki-connect-change-port.jpg#max-width-720px){data-zoomable}
+![端口占用](./screenshot/faq/anki-connect-change-port.jpg#max-width){data-zoomable}
 
-### 移动端同步
+:::
 
-数据流传过程:
+::: info 移动端同步数据流传过程:
 
-| 操作                             |               |     |               |
-| :------------------------------- | :------------ | :-- | :------------ |
-| **个人词库**: 点击 **同步 Anki** | 个人词库      | ->  | 电脑端 Anki   |
-| **电脑端** Anki: 点击 **同步**   | 电脑端 Anki   | ->  | Anki Web 云端 |
-| **移动端** Anki: 点击 **同步**   | Anki Web 云端 | ->  | 移动端 Anki   |
+| 操作                             | 起点          | 流向 | 终点          |
+| :------------------------------- | :------------ | :--- | :------------ |
+| **个人词库**: 点击 **同步 Anki** | 个人词库      | ->   | 电脑端 Anki   |
+| **电脑端** Anki: 点击 **同步**   | 电脑端 Anki   | ->   | Anki Web 云端 |
+| **移动端** Anki: 点击 **同步**   | Anki Web 云端 | ->   | 移动端 Anki   |
 
 文字说明:
 
@@ -55,13 +59,14 @@
 
 - 然后，再在移动端 Anki，选择同步，才可以把 Anki Web 同步到移动端。
 
+:::
+
 ## ollama 本地大模型 跨域问题 {#ollama-cors}
 
-设置 CORS 环境变量: **OLLAMA_ORIGINS** ，来自[Medium 文章](https://medium.com/dcoderai/how-to-handle-cors-settings-in-ollama-a-comprehensive-guide-ee2a5a1beef0)。
+设置 CORS **环境变量**: **OLLAMA_ORIGINS** ，来自[Medium 文章](https://medium.com/dcoderai/how-to-handle-cors-settings-in-ollama-a-comprehensive-guide-ee2a5a1beef0)。
 
-- **macOS**:
-
-在 macOS 上，如果您将 ollama 作为应用程序运行，则设置环境变量涉及使用 launchctl 。此方法允许您定义允许哪些源访问您的资源。设置环境变量：
+::: details macOS
+在 macOS 上，如果您将 ollama 作为应用程序运行，则设置环境变量涉及使用 **launchctl** 。此方法允许您定义允许哪些源访问您的资源。设置 **环境变量**：
 
 对于允许所有域：要允许所有域从您的应用程序请求资源，请使用以下命令：
 
@@ -69,49 +74,52 @@
 launchctl setenv OLLAMA_ORIGINS "*"
 ```
 
-设置所需的环境变量后，**重新启动 OLLAMA** 应用程序以应用更改。
+设置所需的 **环境变量**后，**重新启动 OLLAMA** 应用程序以应用更改。
 
 ```shell
 brew services restart ollama
-```
+:::
 
-- **Windows**:
-
-在 Windows 上，ollama 使用为用户或系统设置的**环境变量**：
+::: details Windows
+在 Windows 上，ollama 使用为用户或系统设置的 **环境变量**：
 
 通过从任务栏退出应用程序来确保 ollama 没有运行。
 
-打开控制面板并导航至“编辑系统环境变量”。
+打开控制面板并导航至“编辑系统 **环境变量**”。
 
 选择编辑或创建名为 **OLLAMA_ORIGINS** 的新变量。允许所有域：
 
 ```
-OLLAMA_ORIGINS=*
-```
 
-- **Linux**:
+OLLAMA_ORIGINS=\*
 
-对于将 ollama 作为 systemd 服务运行的 Linux 用户， **systemctl** 命令用于设置环境变量：
+````
+:::
+
+::: details Linux
+对于将 ollama 作为 systemd 服务运行的 Linux 用户， **systemctl** 命令用于设置 **环境变量**：
 
 使用 systemctl edit ollama.service 在编辑器中打开服务文件。
 
 ```shell
 systemctl edit ollama.service
-```
+````
 
 在 [Service] 部分中，添加包含 CORS 设置的 Environment 行。对于无限制访问：
 
-```
+```service
 [Service]
 Environment="OLLAMA_ORIGINS=*"
 ```
 
-保存更改，然后重新加载 systemd 并使用以下命令**重新启动 ollama**：
+保存更改，然后重新加载 systemd 并使用以下命令 **重新启动 ollama**：
 
 ```shell
 systemctl daemon-reload
 systemctl restart ollama
 ```
+
+:::
 
 ## Win 缺失内置 TTS
 
@@ -123,7 +131,7 @@ systemctl restart ollama
 
 - Edge 设置 -> 外观 -> 选择文本时的微型菜单 -> **关闭「选择文本时显示迷你菜单」**
 
-  ![微型菜单](./screenshot/win-mini-menu.jpg#max-width-720px){data-zoomable}
+  ![微型菜单](./screenshot/win-mini-menu.jpg#max-width){data-zoomable}
 
 ## 普通文本如何使用
 
@@ -133,35 +141,33 @@ systemctl restart ollama
 
 如果 PDF 非文字版，而是图片影印版，则无法识别。
 
-## 打开本地 Html 文件
+## 打开本地 HTML 文件
 
-保存的网页（或本地的网页文件），是否能正常使用插件？
+用浏览器打开本地保存的网页时，如何启用插件？
 
-1. **启用本地文件权限**
+::: details 网页保存到本地
 
-   - 权限设置：
-     ![右键打开权限](./screenshot/faq/open-setting.png#max-width-250px){data-zoomable}
-   - 授权本地文件：
-     ![文件授权](./screenshot/faq/allow-file-access.png#max-width-640px){data-zoomable}
+建议选择 **「网页，全部」**。注意：不能选择<del>「网页（单个文件）」</del>!
 
-2. 页面保存时，建议选择 **「网页，全部」** 。注意：不能选择<del>「网页（单个文件）」</del>!
+**示例：**
+![本地网页文件](./screenshot/faq/save-html.jpg#max-width-320px){data-zoomable}
 
-   **示例：**
-   ![本地网页文件](./screenshot/faq/save-html.jpg#max-width-320px){data-zoomable}
+:::
 
-3. 最后，用浏览器打开保存后的网页文件，再次开启插件。
+::: details 启用插件的本地权限
+
+- 设置权限：
+  ![右键打开权限](./screenshot/faq/open-setting.png#max-width-250px){data-zoomable}
+- 授权本地文件：
+  ![文件授权](./screenshot/faq/allow-file-access.png#max-width){data-zoomable}
+- 最后，用浏览器打开保存后的网页文件，选择开启插件。
+  :::
 
 <script setup>
   import WinMissTTS from './comp/WinMissTTS.vue';
 </script>
 
 <style module>
-img[src*="#max-width-720px"] {
- max-width: 720px;
-}
-img[src*="#max-width-640px"] {
- max-width: 640px;
-}
 img[src*="#max-width-320px"] {
  max-width: 320px;
 }
