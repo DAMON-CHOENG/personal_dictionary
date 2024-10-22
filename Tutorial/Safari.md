@@ -8,6 +8,3 @@ Intel 芯片的朋友，如有需要，请点击[联系](/Contact)。需要你�
 
 <script setup>
 </script>
-
-<style module>
-</style>

@@ -4,10 +4,10 @@
 Chrome、Edge 浏览器 <u>**v130 版本**</u>，插件需要更新至 <u>**v0.11 版本**</u>。
 :::
 
-| 应用商店 | 插件发布状态      |
-| -------- | ----------------- |
-| Edge     | <u>**审核中...**</u> |
-| Chrome   | 已上架，请更新    |
+| 应用商店 | 插件发布状态         |
+| -------- | -------------------- |
+| Edge     | <u>**审核中...**</u>，下载[离线安装包](../extension-releases/personal-vocabulary-0.11.0.1.zip) |
+| Chrome   | 已上架，请更新       |
 
 ## 0.11.0
 
@@ -39,18 +39,3 @@ Chrome、Edge 浏览器 <u>**v130 版本**</u>，插件需要更新至 <u>**v0.1
 2. 输入区域可能造成冲突 @wx:Z @mail:Sanchez Evans
 3. 生词语境，存在 5 条记录时，新增记录只会更新第 5 条 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX5TF)
 4. 删除语境时，同步删除生词记录 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX6N5)
-
-<style module>
-img[src*="#max-width-720px"] {
-  max-width: 720px;
-}
-img[src*="#max-width-540px"] {
-  max-width: 540px;
-}
-img[src*="#max-width-360px"] {
-  max-width: 360px;
-}
-img[src*="#max-width-290px"] {
-  max-width: 290px;
-}
-</style>

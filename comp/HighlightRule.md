@@ -31,13 +31,3 @@
   | developer.mozilla.org/zh-CN/ | ❌ |
   | learn.microsoft.com/en-US/ | ❌ |
   | learn.microsoft.com/zh-CN/ | ❌ |
-
-<style module>
-img[src*="#max-width-720px"] {
-  width: 100%;
-  max-width: 720px;
-}
-img[src*="#width-360px"] {
-  width: 360px;
-}
-</style>

@@ -1,5 +1,22 @@
 # 常见问题
 
+## 切换单词等级时的注意事项
+
+1. 服务端只存最必要的数据
+2. 切换后，要确保与切换前，原来文章中怎么高亮的，切换后，依然还是一样高亮。
+
+举例：
+
+低等级（高中）向 高等级（四级）切换时：
+
+- 之前处于低等级（高中）时，则四级 **默认是生词** ，但经过使用后， **四级中存在熟词记录、生词语境** 。
+- 当切换为高等级（四级）时，则四级 **默认是熟词** ，对于前面高等级（四级）中生成的熟词记录、生词语境，则 **删除熟词记录、生词语境**。
+
+高等级（四级）向 低等级（高中）切换时：
+
+- 之前处于高等级（四级）时，则四级 **默认是熟词** ，但经过使用后， **四级中存在生词记录、生词语境** 。
+- 当切换为低等级（高中）时，则四级 **默认是生词** ，对于前面高等级（四级）中生词记录，则 **删除生词记录**。
+
 ## 兼容规则 {#compatibleRule}
 
 ::: tip 情景
@@ -156,22 +173,16 @@ systemctl restart ollama
 
 ::: details 启用插件的本地权限
 
-- 设置权限：
-  ![右键打开权限](./screenshot/faq/open-setting.png#max-width-250px){data-zoomable}
-- 授权本地文件：
-  ![文件授权](./screenshot/faq/allow-file-access.png#max-width){data-zoomable}
-- 最后，用浏览器打开保存后的网页文件，选择开启插件。
-  :::
+1. 设置权限：
+   ![右键打开权限](./screenshot/faq/open-setting.png#max-width-250px){data-zoomable}
+2. 授权本地文件：
+   ![文件授权](./screenshot/faq/allow-file-access.png#max-width){data-zoomable}
+3. 最后，用浏览器打开保存后的网页文件。
+   - **点击插件图标**
+   - **选择「开启高亮」**
+
+:::
 
 <script setup>
   import WinMissTTS from './comp/WinMissTTS.vue';
 </script>
-
-<style module>
-img[src*="#max-width-320px"] {
- max-width: 320px;
-}
-img[src*="#max-width-250px"] {
- max-width: 250px;
-}
-</style>

@@ -27,10 +27,3 @@
 <script setup>
 import IosSetup from '../comp/IosSetup.vue';
 </script>
-
-<style module>
-img[src*="#max-width-375px"] {
-  width: 100%;
-  max-width: 375px;
-}
-</style>

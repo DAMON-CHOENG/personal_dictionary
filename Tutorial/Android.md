@@ -41,7 +41,7 @@
 
 - **手动安装**：
 
-  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.10.3.zip)，适用于 Chrome、Edge、Kiwi
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.11.0.1.zip)，适用于 Chrome、Edge、Kiwi
 
   2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
 
@@ -62,10 +62,3 @@
   import { useData } from 'vitepress';
   const { isDark } = useData();
 </script>
-
-<style module>
-img[src*="#max-width-512px"] {
-  width: 100%;
-  max-width: 512px;
-}
-</style>

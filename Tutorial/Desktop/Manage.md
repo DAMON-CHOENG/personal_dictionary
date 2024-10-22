@@ -78,13 +78,3 @@
     }
   });
 </script>
-
-<style module>
-
-
-img[src*="#max-width-512px"] {
-  width: 100%;
-  max-width: 512px;
-}
-
-</style>
