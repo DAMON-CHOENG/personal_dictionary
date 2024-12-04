@@ -179,7 +179,8 @@ export default defineConfig({
         {
           text: "更新日志",
           items: [
-            { text: "v0.11", link: "/UpdateLog/" },
+            { text: "v0.12", link: "/UpdateLog/" },
+            { text: "v0.11", link: "/UpdateLog/0.11" },
             { text: "v0.10", link: "/UpdateLog/0.10" },
             { text: "v0.9", link: "/UpdateLog/0.9" },
             { text: "v0.8", link: "/UpdateLog/0.8" },
@@ -223,5 +224,15 @@ export default defineConfig({
   sitemap: {
     hostname: "https://mingchang.wang",
     lastmodDateOnly: false,
+  },
+  
+  vite: {
+    css: {
+      preprocessorOptions: {
+        scss: {
+          api: "modern-compiler",
+        },
+      },
+    },
   },
 });

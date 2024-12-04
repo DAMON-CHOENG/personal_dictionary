@@ -1,41 +1,41 @@
-# v0.11
+# v0.12
 
-::: danger 升级
-Chrome、Edge 浏览器 <u>**v130 版本**</u>，插件需要更新至 <u>**v0.11 版本**</u>。
-:::
-
-| 应用商店 | 插件发布状态         |
-| -------- | -------------------- |
-| Edge     | <u>**审核中...**</u>，下载[离线安装包](../extension-releases/personal-vocabulary-0.11.0.1.zip) |
-| Chrome   | 已上架，请更新       |
-
-## 0.11.0
+## 0.12.0
 
 ### 更新
 
-1. **生词语境**，增加**等级过滤** [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAV04B)
-2. **生词语境**，增加展示单词原形（Anki 同步后同样支持展示原形）
+1. **侧边栏**: 增加词典功能，方便使用 **本地 mdx 词典** @Wx:Joy [@mofrom-fg](https://gitee.com/mofrom-fg)
 
-   ![生词语境](../screenshot/update/0.11.0/0.11.0-wordcontext.jpg#max-width-720px){data-zoomable}
+   - **设置 URL**
+     ![设置](../screenshot/update/0.12/0.12.0-setting-mdict.webp#max-width-720px){data-zoomable}
 
-3. **兼容规则**，增加**编辑**功能
+   - **查词侧边栏**
+     ![侧边栏](../screenshot/update/0.12/0.12.0-sidebar-mdict.webp#max-width-360px){data-zoomable}
 
-   ![兼容规则](../screenshot/update/0.11.0/0.11.0-compatiblerule-edit.jpg#max-width-720px){data-zoomable}
+2. **大模型**: 增加 **百度**、**商汤**、**智谱**、**硅基流动**
 
-4. **兼容规则**，指定的元素，从禁止功能，改变为只禁止高亮，但可以使用功能键
+   - ![商汤](../screenshot/update/0.12/0.12.0-gpt-sense-nova.webp#max-width-720px){data-zoomable}
 
-   ![兼容规则](../screenshot/update/0.11.0/0.11.0-compatiblerule-show.jpg#max-width-540px){data-zoomable}
+   <!--
+   - ![百度](../screenshot/update/0.12/0.12.0-gpt-baidu.webp#max-width-720px){data-zoomable}
+   - ![智谱](../screenshot/update/0.12/0.12.0-gpt-zhipu.webp#max-width-720px){data-zoomable}
+   - ![硅基流动](../screenshot/update/0.12/0.12.0-gpt-siliconflow.webp#max-width-720px){data-zoomable}
+   -->
 
-5. 如修改默认开启**快捷键**，在 popup 弹出页面，则提示为修改后的快捷键 [@liyuewen](https://gitee.com/wamich/personal-vocabulary/issues/IAUUFP)
+3. **翻译**：更新主题、样式、调整默认位置。（原黑底白字在白色网页中有点反差过大）
 
-   ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-edit.jpg#max-width-720px){data-zoomable}
-   ![修改快捷键](../screenshot/update/0.11.0/0.11.0-shortcut-show.jpg#max-width-290px){data-zoomable}
+   - **机译**
+     ![机译](../screenshot/update/0.12/0.12.0-tran-machine.webp#max-width-720px){data-zoomable}
 
-6. 元素（如视频）**全屏时，自动隐藏**页面生词一览等按钮 [@我大哥](https://gitee.com/wamich/personal-vocabulary/issues/IAU9T7)
+   - **直译** (生词单独高亮)
+     ![直译](../screenshot/update/0.12/0.12.0-tran-literal.webp#max-width-720px){data-zoomable}
 
-### 修复 bug
+4. **Anki** 修复 bug:
 
-1. Chrome、Edge 浏览器 v130 版本，插件无法开启 @wx:波波童（Bob） @wx:一路向南
-2. 输入区域可能造成冲突 @wx:Z @mail:Sanchez Evans
-3. 生词语境，存在 5 条记录时，新增记录只会更新第 5 条 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX5TF)
-4. 删除语境时，同步删除生词记录 [@ZXK325](https://gitee.com/wamich/personal-vocabulary/issues/IAX6N5)
+   - 无法显示卡片 [@Turing-W](https://gitee.com/wamich/personal-vocabulary/issues/IB1Z5W)
+   - 只能朗读第一段句子 [@nihaocool1980](https://gitee.com/wamich/personal-vocabulary/issues/IB5R1O)
+
+5. 其他
+   - 修复百度网盘视频字幕无法查词 @Wx:Joy
+   - 完善单词等级切换逻辑，提供从 anki 中导入生词功能 @wx:peek [@mofrom-fg](https://gitee.com/wamich/personal-vocabulary/issues/IAYAUN)
+   - 增减生词快捷键定制 [@gacety](https://gitee.com/wamich/personal-vocabulary/issues/IB1PTY)

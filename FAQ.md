@@ -93,7 +93,7 @@ launchctl setenv OLLAMA_ORIGINS "*"
 
 设置所需的 **环境变量**后，**重新启动 OLLAMA** 应用程序以应用更改。
 
-```shell
+````shell
 brew services restart ollama
 :::
 
@@ -107,10 +107,9 @@ brew services restart ollama
 选择编辑或创建名为 **OLLAMA_ORIGINS** 的新变量。允许所有域：
 
 ```
-
-OLLAMA_ORIGINS=\*
-
+OLLAMA_ORIGINS=*
 ````
+
 :::
 
 ::: details Linux
@@ -120,11 +119,11 @@ OLLAMA_ORIGINS=\*
 
 ```shell
 systemctl edit ollama.service
-````
+```
 
 在 [Service] 部分中，添加包含 CORS 设置的 Environment 行。对于无限制访问：
 
-```service
+```ini
 [Service]
 Environment="OLLAMA_ORIGINS=*"
 ```

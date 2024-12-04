@@ -28,9 +28,6 @@ hero:
     - theme: btn-kiwi
       text: Edge/Kiwi(安卓)
       link: ./Tutorial/Android
-    - theme: btn-offline-file
-      text: Edge(离线安装包)
-      link: ./extension-releases/personal-vocabulary-0.11.0.1.zip
 
 features:
   - icon: A
