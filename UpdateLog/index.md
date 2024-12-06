@@ -10,6 +10,10 @@
      ![设置](../screenshot/update/0.12/0.12.0-setting-mdict.webp#max-width-720px){data-zoomable}
 
    - **查词侧边栏**
+
+     ::: tip 设置问题，请查看 FAQ: [MDX 词典服务](/FAQ#mdx)
+     :::
+
      ![侧边栏](../screenshot/update/0.12/0.12.0-sidebar-mdict.webp#max-width-360px){data-zoomable}
 
 2. **大模型**: 增加 **百度**、**商汤**、**智谱**、**硅基流动**

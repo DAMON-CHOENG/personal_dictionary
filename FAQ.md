@@ -1,5 +1,40 @@
 # 常见问题
 
+## MDX 词典服务 {#mdx}
+
+### 服务开源地址
+
+js-mdx-server: [Gitee](https://gitee.com/wamich/js-mdx-server) 或 [Github](https://github.com/wamich/js-mdx-server)
+
+### 推荐词典
+
+#### [精装 - 牛津高阶双解第 10 版完美版（OALDPE）](https://forum.freemdict.com/t/topic/30466)
+
+::: tip 替换 oaldpe.js
+
+为适配网页版，需要对下载后的 <u>oaldpe.js</u>，进行细微修改。  
+请下载修改后的文件 <a href="/mdx/oaldpe.js" download> oaldpe.js</a>，并替换原 <u>oaldpe.js</u> 文件。
+
+:::
+
+::: details oaldpe.js 修改说明：
+
+- 增加缓存： $.ajaxSetup({ cache: true });
+- eruda、opencc-js、crypto-js 依赖采用 CDN 下载，并缓存
+- 修改 isPreview 函数，阻止 iframe 中直接使用 parent.document 报错
+
+:::
+
+::: tip 注意事项
+朗读例句时，需要 **关闭** 例句在线朗读（Online Example Pron）
+
+![例句在线朗读](./screenshot/faq/mdx-online-example-pron.webp#max-width-320px){data-zoomable}
+
+情形: 当 **开启** 例句在线朗读（Online Example Pron）时，**MDX 服务** 播放本地音频的同时，**词典 oaldpe.js** 也播放在线音频，造成同时播放的冲突。
+
+原因: **MDX 服务** 对 **离线音频** 进行了 **通用处理**，但同时 **词典 oaldpe.js** 也对此进行了处理。
+:::
+
 ## 切换单词等级时的注意事项
 
 1. 服务端只存最必要的数据
