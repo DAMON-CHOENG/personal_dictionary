@@ -1,8 +1,15 @@
 # v0.12
 
-## 0.12.0
+## 0.12.1
 
-### 更新
+1. **大模型**: 增加 **谷歌**
+
+2. Anki bug 修复：
+
+   - 同步到 Anki 后，显示同步成功，但生词语境内没有笔记和卡片 [@世界航海](https://gitee.com/wamich/personal-vocabulary/issues/IB9TNR)
+   - 同步到 Anki 后，单引号'会变成 undefined [@hhswei](https://gitee.com/wamich/personal-vocabulary/issues/IBBDNX)
+
+## 0.12.0
 
 1. **侧边栏**: 增加词典功能，方便使用 **本地 mdx 词典** @Wx:Joy [@mofrom-fg](https://gitee.com/mofrom-fg)
 
