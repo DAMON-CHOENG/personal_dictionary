@@ -10,18 +10,18 @@ js-mdx-server: [Gitee](https://gitee.com/wamich/js-mdx-server) 或 [Github](http
 
 #### [精装 - 牛津高阶双解第 10 版完美版（OALDPE）](https://forum.freemdict.com/t/topic/30466)
 
-::: tip 替换 oaldpe.js
+::: tip 优化 oaldpe.js
 
-为适配网页版，需要对下载后的 <u>oaldpe.js</u>，进行细微修改。  
-请下载修改后的文件 <a href="/mdx/oaldpe.js" download> oaldpe.js</a>，并替换原 <u>oaldpe.js</u> 文件。
+[作者 Hazuki](https://forum.freemdict.com/u/Hazuki) 已在新版词典的网盘文件中做了优化，可以正常使用。  
+也可下载修改 <a href="/mdx/oaldpe.js" download> oaldpe.js</a> 文件，替换原 <u>oaldpe.js</u> 文件。（见修改说明）
 
 :::
 
 ::: details oaldpe.js 修改说明：
 
-- 增加缓存： $.ajaxSetup({ cache: true });
-- eruda、opencc-js、crypto-js 依赖采用 CDN 下载，并缓存
-- 修改 isPreview 函数，阻止 iframe 中直接使用 parent.document 报错
+- 词典作者已完善：<del>增加缓存： $.ajaxSetup({ cache: true });</del>
+- 词典作者已完善：<del>修改 isPreview 函数，阻止 iframe 中直接使用 parent.document 报错</del>
+- 由于缺少 eruda、opencc-js、crypto-js 库文件，为避免请求 404，注释本地请求，直接请求 CDN
 
 :::
 
