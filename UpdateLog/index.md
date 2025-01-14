@@ -1,52 +1,16 @@
-# v0.12
+# v0.13
 
-## 0.12.1
+## 0.13.0
 
-1. **大模型**: 增加 **谷歌**
+1. 改进 **兼容模式**，大部分情况，不再需要额外设置；
+2. **PDF** 高亮**仅支持: <u>下划线</u> 高亮**，**不支持:** <del>背景+字体色</del>；
+3. 点击插件图标**弹出页**中，【文件】增加多网站支持，如： [沉浸式翻译](https://app.immersivetranslate.com/)、[Koodo](https://web.koodoreader.com/)、[Flow](https://app.flowoss.com/)；
+4. 查词界面中，增加 **AI 词典**（将持续完善...）；
+5. 修复 **与简阅插件适配 bug** [@Qin-Dong](https://gitee.com/wamich/personal-vocabulary/issues/IBFVEC)；
+6. 完善 **R 键朗读** 功能。 感谢 B 站 <u>窘鸭</u>、<u>鬥公举 fuam</u> 建议
 
-2. Anki bug 修复：
-
-   - 同步到 Anki 后，显示同步成功，但生词语境内没有笔记和卡片 [@世界航海](https://gitee.com/wamich/personal-vocabulary/issues/IB9TNR)
-   - 同步到 Anki 后，单引号'会变成 undefined [@hhswei](https://gitee.com/wamich/personal-vocabulary/issues/IBBDNX)
-
-## 0.12.0
-
-1. **侧边栏**: 增加词典功能，方便使用 **本地 mdx 词典** @Wx:Joy [@mofrom-fg](https://gitee.com/mofrom-fg)
-
-   - **设置 URL**
-     ![设置](../screenshot/update/0.12/0.12.0-setting-mdict.webp#max-width-720px){data-zoomable}
-
-   - **查词侧边栏**
-
-     ::: tip 设置问题，请查看 FAQ: [MDX 词典服务](/FAQ#mdx)
-     :::
-
-     ![侧边栏](../screenshot/update/0.12/0.12.0-sidebar-mdict.webp#max-width-360px){data-zoomable}
-
-2. **大模型**: 增加 **百度**、**商汤**、**智谱**、**硅基流动**
-
-   - ![商汤](../screenshot/update/0.12/0.12.0-gpt-sense-nova.webp#max-width-720px){data-zoomable}
-
-   <!--
-   - ![百度](../screenshot/update/0.12/0.12.0-gpt-baidu.webp#max-width-720px){data-zoomable}
-   - ![智谱](../screenshot/update/0.12/0.12.0-gpt-zhipu.webp#max-width-720px){data-zoomable}
-   - ![硅基流动](../screenshot/update/0.12/0.12.0-gpt-siliconflow.webp#max-width-720px){data-zoomable}
-   -->
-
-3. **翻译**：更新主题、样式、调整默认位置。（原黑底白字在白色网页中有点反差过大）
-
-   - **机译**
-     ![机译](../screenshot/update/0.12/0.12.0-tran-machine.webp#max-width-720px){data-zoomable}
-
-   - **直译** (生词单独高亮)
-     ![直译](../screenshot/update/0.12/0.12.0-tran-literal.webp#max-width-720px){data-zoomable}
-
-4. **Anki** 修复 bug:
-
-   - 无法显示卡片 [@Turing-W](https://gitee.com/wamich/personal-vocabulary/issues/IB1Z5W)
-   - 只能朗读第一段句子 [@nihaocool1980](https://gitee.com/wamich/personal-vocabulary/issues/IB5R1O)
-
-5. 其他
-   - 修复百度网盘视频字幕无法查词 @Wx:Joy
-   - 完善单词等级切换逻辑，提供从 anki 中导入生词功能 @wx:peek [@mofrom-fg](https://gitee.com/wamich/personal-vocabulary/issues/IAYAUN)
-   - 增减生词快捷键定制 [@gacety](https://gitee.com/wamich/personal-vocabulary/issues/IB1PTY)
+   - 当查词或翻译时，朗读单词或整句；
+   - 当有选择文本时，朗读选中内容；
+   - 除了上述 2 种情况，朗读鼠标所指内容。
+     - 只按 **1 次**，朗读**单词**
+     - 连按 **2 次**，朗读**整句**

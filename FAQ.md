@@ -78,12 +78,12 @@ js-mdx-server: [Gitee](https://gitee.com/wamich/js-mdx-server) 或 [Github](http
 
 **安卓版：非谷歌商店安装方法**：
 
-- **Github**: <https://github.com/ankidroid/Anki-Android/releases/tag/v2.18.4>  
-  建议选择: **AnkiDroid-2.18.4-arm64-v8a.apk**
+- **Github**: <https://github.com/ankidroid/Anki-Android/releases/tag/v2.20.1>  
+  建议选择: **AnkiDroid-2.20.1-arm64-v8a.apk**
 
 - **uptodown**: <https://ankidroid.en.uptodown.com/android>
 
-- **百度网盘**: <https://pan.baidu.com/s/1f3IVgbkjQnF-ZC41exzrzg?pwd=cccc>
+- **百度网盘**: <https://pan.baidu.com/s/1WDCV_iQJNrGSQdIro8Zz2w?pwd=cccc>
 
 :::
 
