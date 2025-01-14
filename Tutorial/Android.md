@@ -6,8 +6,7 @@
 
 1. 下载 **Edge Canary** 版（注意：正式版、Beta 版、Dev 版 均不行）。
 
-   - 百度网盘：[microsoft-edge-canary-130-0-2846-0.apk](https://pan.baidu.com/s/1xBv8Jfycw8fK_n0Dt-vUtQ?pwd=cccc)
-   <!-- - 百度网盘：[microsoft-edge-canary-133-0-3065-0.apk](https://pan.baidu.com/s/1OZl9gVT_0y5WSrS9lv-Gvg?pwd=cccc) -->
+   - 百度网盘：[microsoft-edge-canary-133-0-3065-0.apk](https://pan.baidu.com/s/1OZl9gVT_0y5WSrS9lv-Gvg?pwd=cccc)
 
      > Edge 版本**经过测试**，可以保证插件的可用性
 
@@ -42,7 +41,7 @@
 
 - **手动安装**：
 
-  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.13.0.zip)，适用于 Chrome、Edge、Kiwi
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.13.0.1.zip)，适用于 Chrome、Edge、Kiwi
 
   2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
 
