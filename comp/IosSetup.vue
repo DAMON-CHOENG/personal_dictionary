@@ -56,7 +56,7 @@ const stepItems = [
 ];
 
 const carouselCurr = ref(0);
-const beforeChange = (from: number, to: number) => {
+const beforeChange = (_from: number, to: number) => {
   carouselCurr.value = to;
 };
 

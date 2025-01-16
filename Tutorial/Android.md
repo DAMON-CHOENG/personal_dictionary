@@ -4,7 +4,7 @@
 
 安装扩展的前提：
 
-1. 下载 **Edge Canary** 版（注意：正式版、Beta 版、Dev 版 均不行）。
+1. 下载 <b style="color: red;">Canary 版</b>（**注意**：<del>正式版</del>、<del>Beta 版</del>、<del>Dev 版</del> 目前均不行）。
 
    - 百度网盘：[microsoft-edge-canary-133-0-3065-0.apk](https://pan.baidu.com/s/1OZl9gVT_0y5WSrS9lv-Gvg?pwd=cccc)
 
@@ -14,17 +14,18 @@
 
      > Edge 版本**更新频繁**，**不一定能保证插件的稳定性**
 
-2. Edge [扩展安装教程 (跳转 B 站)](https://www.bilibili.com/read/cv33566836/)。
+2. <b style="color: red;">扩展安装教程：</b>
 
-3. 打开 **开发人员选项** > **Extension install by id**
+   1. 下载并安装 **Edge Canary** 版
+   2. 点击 <kbd>设置</kbd> 进入 **设置页**
+   3. 在 **设置页** 最下方，点击 <kbd>关于 Microsoft Edge</kbd>，进入 **关于页**
+   4. 在 **关于页** 最下方，**连击 5 次** Edge Canary 版本号，过程中出现提示 5 more taps to enable Developer options
+   5. 再从 **关于页** <u>返回至</u> **设置页**，点击 **新出现**的 <kbd>开发人员选项</kbd>，进入 **开发者选项页** (Developer options)
+   6. 点击 <kbd>Extension install by id</kbd>，在输入框中输入 **个人词库** 的插件 ID: **egcempkdcpieaobaboopdpfkehceccbd** （请长按复制）。点击<kbd>确定</kbd>后，将自动安装插件。
 
-4. 复制粘贴 扩展 ID: **egcempkdcpieaobaboopdpfkehceccbd**
+  <AndroidSetup />
 
-待完善
-
-> 感谢 [@Qin-Dong](https://gitee.com/Qin-Dong)
-
-## Kiwi 安装
+## <del>Kiwi 安装</del> (过时，新版 v0.13 已不再支持)
 
 ### 1. 下载 **Kiwi** 浏览器（可以安装插件）
 
@@ -60,5 +61,7 @@
 <script setup>
   import { MoreOutlined, MenuOutlined } from "@ant-design/icons-vue";
   import { useData } from 'vitepress';
+  import AndroidSetup from '../comp/AndroidSetup.vue';
+
   const { isDark } = useData();
 </script>
