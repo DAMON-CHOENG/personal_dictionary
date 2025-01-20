@@ -17,15 +17,16 @@
 2. <b style="color: red;">扩展安装教程：</b>
 
    1. 下载并安装 **Edge Canary** 版
-   2. 点击 <kbd>设置</kbd> 进入 **设置页**
+   2. 打开 Edge，点击 <span :class="isDark ? 'bg-gray-700' : 'bg-gray-200'" class="px-1"><MenuOutlined class="inline-block text-[14px] align-[2px]" /></span> (地址栏最右侧图标)，选择 <kbd>设置</kbd> 进入 **设置页**
    3. 在 **设置页** 最下方，点击 <kbd>关于 Microsoft Edge</kbd>，进入 **关于页**
    4. 在 **关于页** 最下方，**连击 5 次** Edge Canary 版本号，过程中出现提示 5 more taps to enable Developer options
    5. 再从 **关于页** <u>返回至</u> **设置页**，点击 **新出现**的 <kbd>开发人员选项</kbd>，进入 **开发者选项页** (Developer options)
-   6. 点击 <kbd>Extension install by id</kbd>，在输入框中输入 **个人词库** 的插件 ID: **egcempkdcpieaobaboopdpfkehceccbd** （请长按复制）。点击<kbd>确定</kbd>后，将自动安装插件。
+   6. 点击 <kbd>Extension install by id</kbd>，在输入框中输入 **个人词库** 的插件 ID: **egcempkdcpieaobaboopdpfkehceccbd** （请长按复制）。点击 <kbd>确定</kbd> 后，自动安装插件
+   7. 后续插件有新版本时，也会自动升级。
 
   <AndroidSetup />
 
-## <del>Kiwi 安装</del> (过时，新版 v0.13 已不再支持)
+## <del>Kiwi 安装</del> (过时， 因长期不更新， 对新版高亮支持不够完整)
 
 ### 1. 下载 **Kiwi** 浏览器（可以安装插件）
 
@@ -42,7 +43,7 @@
 
 - **手动安装**：
 
-  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.13.0.1.zip)，适用于 Chrome、Edge、Kiwi
+  1. [下载离线安装包](../extension-releases/personal-vocabulary-0.13.1.zip)，适用于 Chrome、Edge、Kiwi
 
   2. 勾选开发者模式，点击 <button class="p-1 rounded bg-white" style="border: 1px solid lightgray; color: rgb(64,99,152);">+(from .zip/.crx/.user.js)</button>
 
