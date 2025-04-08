@@ -1,35 +1,21 @@
-# v0.14
+# v0.15
 
-## 0.14.0
+## 0.15.0
 
-更新：
+### 更新
 
-1. 新增 AI 大模型**词典**，增加单词的**语境含义** [@Robbin Wang](https://gitee.com/wamich/personal-vocabulary/issues/IBDF2D) @wx:呀哈哈
+1. 大模型 提供商支持 **多模型** [@soso](https://gitee.com/wamich/personal-vocabulary/issues/IBWPU3)
+   ![大模型设置](../screenshot/update/0.15/0.15.0-gpt.jpg#max-width-640px){data-zoomable}
+2. **查词**、**语法**、**摘要**，增加大模型**切换**功能，可分别设置不同的大模型
+   ![查词](../screenshot/update/0.15/0.15.0-dict.jpg#max-width-375px){data-zoomable}
+3. 语法分析，**增加翻译** (⬇️见下图，**1 号**标记)
+4. 语法分析，非固定模式下，增加 **重试** 操作 (⬇️见下图，**2 号**标记) [@soso](https://gitee.com/wamich/personal-vocabulary/issues/IBWOEZ)
+5. 翻译、语法，增加 **收藏** 功能，**空格键切换** 收藏 (⬇️见下图，**3 号**标记)
+   ![语法](../screenshot/update/0.15/0.15.0-syntax.jpg#max-width-480px){data-zoomable}
+6. 增加收藏的 **翻译记录**
+   ![语法](../screenshot/update/0.15/0.15.0-tran.jpg#max-width-720px){data-zoomable}
 
-   - 词典
-     ![词典](../screenshot/update/0.14/0.14.0-dict-gpt.jpg#max-width-720px){data-zoomable}
+### 修复
 
-   - 语境
-     ![语境](../screenshot/update/0.14/0.14.0-context-gpt.jpg#max-width-720px){data-zoomable}
-
-2. 新增 AI 大模型**摘要**，应对对文章信息快速获取
-
-   ![摘要](../screenshot/update/0.14/0.14.0-extract.jpg#max-width-375px){data-zoomable}
-
-3. 增加自定义大模型（OpenAI 接口兼容）[@Manfred exz](https://chromewebstore.google.com/detail/%E4%B8%AA%E4%BA%BA%E8%AF%8D%E5%BA%93%E9%AB%98%E4%BA%AE%E6%9C%97%E8%AF%BB%E7%BF%BB%E8%AF%91%E7%9B%B4%E8%AF%91%E8%AF%AD%E6%B3%95anki/ecneibafmplgkfjomcbbgbajkleanoml/reviews)
-
-   ![摘要](../screenshot/update/0.14/0.14.0-provider.jpg#max-width-720px){data-zoomable}
-
-4. 增加自定义大模型提示词（词典、摘要）
-
-   ![摘要](../screenshot/update/0.14/0.14.0-prompt.jpg#max-width-720px){data-zoomable}
-
-调整：
-
-1. 朗读功能
-
-   - R 键朗读，改为朗读鼠标指向的句子，不再朗读单词。
-   - 朗读过程中，可以通过 W/X 键朗读前/后句。可以再按 S/Z 键，展开翻译界面。
-
-2. 大模型提供商
-   - 百度、商汤已支持 OpenAI 兼容接口，简化开发复杂性，故不再支持以前的 accessKey、secretKey 认证。
+- 自定义大模型配置失败问题 [issue](https://gitee.com/wamich/personal-vocabulary/issues/IBV07K)
+- 部分网页中，R 键朗读时，再按 S 键展示翻译时，朗读中断 @bili:窘鸭

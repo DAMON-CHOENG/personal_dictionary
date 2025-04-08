@@ -13,7 +13,7 @@
   "dependencies": {
     "@ant-design/icons-vue": "^7.0.1",
     "ant-design-vue": "4.2.6",
-    "docx-preview": "^0.3.3",
+    "docx-preview": "^0.3.4",
     "epubjs": "^0.3.93",
     "github-markdown-css": "^5.8.1",
     "jszip": "^3.10.1",

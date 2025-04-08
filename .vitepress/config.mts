@@ -179,7 +179,8 @@ export default defineConfig({
         {
           text: "更新日志",
           items: [
-            { text: "v0.14", link: "/UpdateLog/" },
+            { text: "v0.15", link: "/UpdateLog/" },
+            { text: "v0.14", link: "/UpdateLog/0.14" },
             { text: "v0.13", link: "/UpdateLog/0.13" },
             { text: "v0.12", link: "/UpdateLog/0.12" },
             { text: "v0.11", link: "/UpdateLog/0.11" },

@@ -4,7 +4,7 @@
 
 ### 服务开源地址
 
-js-mdx-server: [Gitee](https://gitee.com/wamich/js-mdx-server) 或 [Github](https://github.com/wamich/js-mdx-server)
+js-mdx-server: [Github](https://github.com/wamich/js-mdx-server)
 
 ### 推荐词典
 
